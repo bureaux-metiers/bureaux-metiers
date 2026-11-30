@@ -9,19 +9,23 @@ h1{font:700 32px/1.15 Bricolage,Inter,sans-serif;letter-spacing:-.02em;color:var
 .ref{display:inline-block;margin-top:18px;font:600 13px Inter;letter-spacing:.04em;color:var(--navy);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 14px}
 ol{text-align:left;margin:26px 0 0;padding:0 0 0 20px;color:var(--ink)}li{margin:8px 0}
 .btn{display:inline-flex;align-items:center;gap:8px;margin-top:28px;padding:14px 26px;border-radius:999px;background:var(--grad);color:#fff;font:600 15px Inter;text-decoration:none}
-.alt{display:block;margin-top:16px;color:var(--mut);font-size:14px}.alt a{color:var(--navy)}</style></head><body>
+.alt{display:block;margin-top:16px;color:var(--mut);font-size:14px}.alt a{color:var(--navy)}
+.cmdr{margin-top:20px;background:var(--navy);color:#fff;border-radius:16px;padding:16px 18px;text-align:left}.cmdr small{display:block;color:#AEB8D0;font-size:12px;letter-spacing:.05em;text-transform:uppercase}.cmdr b{display:block;font:700 18px Bricolage,Inter,sans-serif;margin-top:4px}.cmdr span{color:#D6DCEB;font-size:14px}</style></head><body>
 <main class="card"><svg class="mark" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 292"><defs><linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#E4572E"/><stop offset="1" stop-color="#FF8A3D"/></linearGradient></defs><polygon points="12,100 72,100 118,210 90,282" fill="#0B1B3F"/><polygon points="88,8 150,8 226,212 197,282" fill="#0B1B3F"/><polygon points="250,8 360,282 300,282 222,80" fill="#0B1B3F"/><polygon points="355,8 436,190 372,190 333,80" fill="url(#g)"/></svg>
 <div class="ok"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
 <h1>Merci, votre paiement est reçu.</h1>
 <p>Votre reçu Paystack vous parvient par e-mail. Nous prenons contact avec vous sous 24 heures ouvrées.</p>
+<div class="cmdr" id="cmdr" hidden></div>
 <span class="ref" id="ref" hidden></span>
-<ol><li>Écrivez-nous sur WhatsApp avec votre référence de paiement.</li><li>Nous fixons ensemble la date de votre installation ou de votre premier échange.</li><li>Votre bureau métier est en place, et l'accompagnement démarre.</li></ol>
+<ol><li>Envoyez-nous ce récapitulatif sur WhatsApp : il contient votre métier, votre formule et votre référence.</li><li>Kit Métier : vous recevez le kit et le guide d'installation. Installation à distance ou Équipe : nous fixons ensemble le rendez-vous en visio.</li><li>Votre bureau est en place, et l'accompagnement démarre.</li></ol>
 <a class="btn" id="wa" href="#" target="_blank" rel="noopener">Nous écrire sur WhatsApp</a>
 <span class="alt">Ou par e-mail : <a href="mailto:ceo@strateis.co">ceo@strateis.co</a> · <a href="./">Retour au site</a></span>
 </main>
 <script>
-const q=new URLSearchParams(location.search),r=q.get('reference')||q.get('trxref')||'';
-const t='Bonjour, je viens de régler une formule des Bureaux Métiers.'+(r?' Référence de paiement : '+r+'.':'')+' Mon métier et ma ville : ';
+const q=new URLSearchParams(location.search),r=q.get('reference')||q.get('trxref')||'';let c=null;try{c=JSON.parse(localStorage.getItem('bm-cmd')||'null')}catch(e){}
+const MD=[["BM-01", "Horizon Projets", "Projets et ONG financés"], ["BM-02", "Batiland Chantiers", "BTP et soumissionnaires"], ["BM-03", "Perspectives Campus", "Cabinets de formation"], ["BM-04", "Ébène Juris", "Avocats et juristes"], ["BM-05", "Comoé Transit", "Transitaires et douane"], ["BM-06", "Akwaba Gestion", "Gestion immobilière"], ["BM-07", "Atlantique Courtage 360", "Courtage en assurances"], ["BM-08", "Atelier Projets", "Architectes et ingénierie"], ["BM-09", "Nomade Studio", "Consultants et indépendants"], ["BM-10", "Kora Missions", "Audit et expertise comptable"], ["BM-11", "Nawa Trace", "Coopératives cacao et café"], ["BM-12", "Lagune Paie", "Paie et personnel"]],OF=[["kit", "Kit Métier", 39000, "Une personne, en autonomie"], ["distance", "Installation à distance", 149000, "1 à 2 personnes"], ["equipe", "Équipe à distance", 349000, "Jusqu'à 5 personnes"]];const mm=q.get('m')||(c&&c.m)||'',ff=q.get('f')||(c&&c.f)||'';const M=MD.find(x=>x[0]===mm),O=OF.find(x=>x[0]===ff);
+if(M&&O){const e=document.getElementById('cmdr');e.innerHTML='<small>Votre commande</small><b>'+O[1]+' — '+M[0]+' '+M[1]+'</b><span>'+M[2]+' · '+O[2].toLocaleString('fr-FR').replace(/ | /g,' ')+' FCFA</span>';e.hidden=false}
+const t='Bonjour, je viens de régler ma commande Bureaux Métiers.'+(M&&O?' Formule : '+O[1]+'. Métier : '+M[0]+' '+M[1]+' ('+M[2]+').':'')+(r?' Référence de paiement : '+r+'.':'')+(c&&c.nom?' Nom : '+c.nom+(c.entreprise?', '+c.entreprise:'')+'.':'')+(M?'':' Mon métier et ma ville : ');
 if(r){const e=document.getElementById('ref');e.textContent='Référence : '+r;e.hidden=false}
 document.getElementById('wa').href='https://wa.me/2250789661640?text='+encodeURIComponent(t);
 </script></body></html>
