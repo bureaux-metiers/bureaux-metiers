@@ -9,7 +9,7 @@ Chaque Bureau Métier réunit :
 - **quatre compétences de rédaction** (skills) qui produisent les documents du métier à l'identité du client : rapports, analyses, notes d'honoraires, offres, comptes rendus ;
 - **une mémoire du métier** qui porte les règles, les paramètres et les textes applicables du client (OHADA, SYSCOHADA, UEMOA, CIMA…).
 
-## Les dix métiers
+## Les douze métiers
 
 | Code | Métier | Application | Compétences de la version complète |
 |---|---|---|---|
@@ -23,6 +23,8 @@ Chaque Bureau Métier réunit :
 | BM-08 | Architectes et bureaux d'études | Atelier Projets | Compte rendu de chantier, Note d'honoraires de l'architecte, CCTP et descriptif, Analyse des offres des entreprises |
 | BM-09 | Consultants, coachs et formateurs en ligne | Nomade Studio | Proposition commerciale, Rapport de mission, Publication d'expertise, Kit d'atelier de facilitation |
 | BM-10 | Cabinets d'audit, d'expertise comptable et de commissariat aux comptes | Kora Missions | Dossier de commissariat aux comptes, Revue analytique SYSCOHADA, Circularisation des tiers, Offre d'audit conforme |
+| BM-11 | Coopératives et exportateurs de cacao, café et anacarde | Nawa Trace | Dossier de diligence d'un lot, État de paiement des producteurs, Rapport du contrôle interne, Rapport de campagne à l'assemblée générale |
+| BM-12 | Paie et gestion du personnel | Lagune Paie | Livre de paie et déclarations, Contrat de travail, Solde de tout compte, Procédure disciplinaire |
 
 ## Essayer
 

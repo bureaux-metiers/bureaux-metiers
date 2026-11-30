@@ -1,0 +1,16 @@
+{
+  "name": "bm-11-apercu",
+  "version": "4.0.0",
+  "description": "Aperçu du Bureau Métier BM-11 — Coopératives et exportateurs de cacao, café et anacarde : une skill de démonstration (Dossier de diligence d'un lot).",
+  "author": {
+    "name": "Bureaux Métiers — Strateis Partners",
+    "email": "ceo@strateis.co"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "bureaux-metiers",
+    "afrique-de-l-ouest",
+    "ohada",
+    "bm-11"
+  ]
+}

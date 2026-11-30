@@ -1,0 +1,377 @@
+{
+ "charte": {
+  "nom": "Lagune RH Services",
+  "adresse": "Immeuble Le Belvédère, boulevard Latrille, Cocody, Abidjan",
+  "contact": "+225 27 22 48 61 30 · paie@lagune-rh.ci",
+  "mentions": "SARL au capital de 10 000 000 FCFA — Externalisation de la paie et conseil en ressources humaines",
+  "couleur": "#1d4ed8",
+  "couleur_fonce": "#1e3a8a",
+  "accent": "#e11d48",
+  "sigles": [
+   "Paie",
+   "Déclarations",
+   "Personnel"
+  ]
+ },
+ "document": {
+  "type": "dossier",
+  "kicker": "PAIE ET DÉCLARATIONS DU MOIS",
+  "titre": "Bâtir Plus SARL — paie de novembre 2026",
+  "sous_titre": "Livre de paie, charges patronales, déclarations CNPS, DGI et taxes de formation, contrôles et note au client",
+  "reference": "PAIE-BTP-2026-11",
+  "date": "27 novembre 2026",
+  "destinataire_court": "Direction de Bâtir Plus SARL",
+  "confidentialite": "Document confidentiel — données salariales",
+  "fichier": "BM-12 - Demo - Paie et declarations Batir Plus novembre"
+ },
+ "blocs": [
+  {
+   "h1": "Ce que vous devez retenir"
+  },
+  {
+   "p": "La paie de novembre de vos 12 salariés représente une masse brute de **3 560 000 FCFA** et un net à virer de **2 907 790 FCFA**. Les déclarations du mois s'élèvent à **1 116 910 FCFA**, à verser au plus tard le 15 décembre 2026 [échéance à vérifier selon votre régime de déclaration]."
+  },
+  {
+   "chiffres": [
+    {
+     "valeur": "3 560 000",
+     "libelle": "Masse brute (FCFA)"
+    },
+    {
+     "valeur": "2 907 790",
+     "libelle": "Net à virer (FCFA)"
+    },
+    {
+     "valeur": "4 059 700",
+     "libelle": "Coût total employeur (FCFA)"
+    },
+    {
+     "valeur": "1 116 910",
+     "libelle": "À déclarer et verser (FCFA)"
+    }
+   ]
+  },
+  {
+   "h1": "Livre de paie"
+  },
+  {
+   "tableau": {
+    "entetes": [
+     "Salarié",
+     "Parts",
+     "Brut",
+     "CNPS",
+     "ITS",
+     "Net"
+    ],
+    "lignes": [
+     [
+      "Koffi Yao",
+      "3",
+      "385 000",
+      "24 255",
+      "34 850",
+      "325 895"
+     ],
+     [
+      "Aminata Koné",
+      "2",
+      "420 000",
+      "26 460",
+      "53 200",
+      "340 340"
+     ],
+     [
+      "Ibrahim Sangaré",
+      "3,5",
+      "980 000",
+      "61 740",
+      "159 700",
+      "758 560"
+     ],
+     [
+      "Serge Aka",
+      "2",
+      "145 000",
+      "9 135",
+      "200",
+      "110 665"
+     ],
+     [
+      "Moussa Traoré",
+      "1",
+      "138 000",
+      "8 694",
+      "10 080",
+      "119 226"
+     ],
+     [
+      "Didier Kouamé",
+      "2,5",
+      "152 000",
+      "9 576",
+      "0",
+      "142 424"
+     ],
+     [
+      "Lassina Soro",
+      "2",
+      "168 000",
+      "10 584",
+      "3 880",
+      "153 536"
+     ],
+     [
+      "Rokia Doumbia",
+      "1,5",
+      "195 000",
+      "12 285",
+      "13 700",
+      "169 015"
+     ],
+     [
+      "Hamidou Sylla",
+      "1",
+      "82 000",
+      "5 166",
+      "1 120",
+      "75 714"
+     ],
+     [
+      "Guy Konaté",
+      "2",
+      "79 000",
+      "4 977",
+      "0",
+      "64 023"
+     ],
+     [
+      "Estelle N'Guessan",
+      "2",
+      "720 000",
+      "45 360",
+      "116 200",
+      "558 440"
+     ],
+     [
+      "Bakary Diallo",
+      "3",
+      "96 000",
+      "6 048",
+      "0",
+      "89 952"
+     ]
+    ],
+    "num": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "largeurs": [
+     4.6,
+     1.4,
+     2.6,
+     2.2,
+     2.2,
+     2.6
+    ],
+    "total": [
+     "Total",
+     "",
+     "3 560 000",
+     "224 280",
+     "392 930",
+     "2 907 790"
+    ]
+   }
+  },
+  {
+   "tableau": {
+    "entetes": [
+     "Salarié",
+     "CNPS employeur",
+     "Contribution 2,8 %",
+     "Formation 1 %",
+     "Coût total"
+    ],
+    "lignes": [
+     [
+      "Koffi Yao",
+      "37 170",
+      "10 780",
+      "3 850",
+      "436 800"
+     ],
+     [
+      "Aminata Koné",
+      "39 865",
+      "11 760",
+      "4 200",
+      "475 825"
+     ],
+     [
+      "Ibrahim Sangaré",
+      "82 985",
+      "27 440",
+      "9 800",
+      "1 100 225"
+     ],
+     [
+      "Serge Aka",
+      "18 690",
+      "4 060",
+      "1 450",
+      "169 200"
+     ],
+     [
+      "Moussa Traoré",
+      "18 151",
+      "3 864",
+      "1 380",
+      "161 395"
+     ],
+     [
+      "Didier Kouamé",
+      "19 229",
+      "4 256",
+      "1 520",
+      "177 005"
+     ],
+     [
+      "Lassina Soro",
+      "20 461",
+      "4 704",
+      "1 680",
+      "194 845"
+     ],
+     [
+      "Rokia Doumbia",
+      "22 540",
+      "5 460",
+      "1 950",
+      "224 950"
+     ],
+     [
+      "Hamidou Sylla",
+      "13 839",
+      "2 296",
+      "820",
+      "98 955"
+     ],
+     [
+      "Guy Konaté",
+      "13 608",
+      "2 212",
+      "790",
+      "95 610"
+     ],
+     [
+      "Estelle N'Guessan",
+      "62 965",
+      "20 160",
+      "7 200",
+      "810 325"
+     ],
+     [
+      "Bakary Diallo",
+      "14 917",
+      "2 688",
+      "960",
+      "114 565"
+     ]
+    ],
+    "num": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "largeurs": [
+     4.6,
+     3,
+     3,
+     2.6,
+     3
+    ],
+    "total": [
+     "Total",
+     "364 420",
+     "99 680",
+     "35 600",
+     "4 059 700"
+    ],
+    "titre": "Charges patronales"
+   }
+  },
+  {
+   "h1": "Déclarations à déposer"
+  },
+  {
+   "tableau": {
+    "entetes": [
+     "Organisme",
+     "Montant (FCFA)",
+     "Échéance",
+     "Mode"
+    ],
+    "lignes": [
+     [
+      "CNPS",
+      "588 700",
+      "15 décembre 2026",
+      "Télédéclaration et paiement en ligne"
+     ],
+     [
+      "DGI — ITS et contribution employeur",
+      "492 610",
+      "15 décembre 2026",
+      "Télédéclaration et paiement en ligne"
+     ],
+     [
+      "FDFP — taxes de formation",
+      "35 600",
+      "15 décembre 2026",
+      "Télédéclaration et paiement en ligne"
+     ]
+    ],
+    "num": [
+     1
+    ],
+    "largeurs": [
+     6,
+     3,
+     3,
+     4.6
+    ],
+    "total": [
+     "Total",
+     "1 116 910",
+     "",
+     ""
+    ]
+   }
+  },
+  {
+   "p": "Taux de la taxe de formation (taxe d'apprentissage et formation professionnelle continue) retenus à 1 % au total dans cet exemple [à vérifier selon la situation de l'employeur]. Taux d'accident du travail de Bâtir Plus : 5 %."
+  },
+  {
+   "h1": "Contrôles réalisés"
+  },
+  {
+   "puces": [
+    "Aucun salaire de base sous le SMIG de 75 000 FCFA ; les deux manœuvres sont au minimum de leur catégorie [grille conventionnelle à vérifier].",
+    "Serge Aka et Guy Konaté ont une avance déduite (25 000 et 10 000 FCFA), avec bon signé.",
+    "Ibrahim Sangaré passe de 3 à 3,5 parts (naissance du 9 novembre, acte reçu) : son ITS baisse de 11 000 FCFA.",
+    "Total des déclarations égal aux retenues et charges du livre de paie."
+   ]
+  },
+  {
+   "signature": [
+    "Abidjan, le 27 novembre 2026",
+    "Serge N'Guessan, gestionnaire de paie"
+   ]
+  }
+ ]
+}

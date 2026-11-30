@@ -1,0 +1,16 @@
+{
+  "name": "bm-12-apercu",
+  "version": "4.0.0",
+  "description": "Aperçu du Bureau Métier BM-12 — Paie et gestion du personnel : une skill de démonstration (Livre de paie et déclarations).",
+  "author": {
+    "name": "Bureaux Métiers — Strateis Partners",
+    "email": "ceo@strateis.co"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "bureaux-metiers",
+    "afrique-de-l-ouest",
+    "ohada",
+    "bm-12"
+  ]
+}

@@ -1,0 +1,363 @@
+{
+ "charte": {
+  "nom": "Coopérative Agricole Nawa Horizon",
+  "adresse": "Quartier Résidentiel, route de Méagui, Soubré",
+  "contact": "+225 27 34 72 18 05 · direction@canah-coop.ci",
+  "mentions": "Société coopérative avec conseil d'administration (CANAH-COOP CA) — agréée par le Conseil du Café-Cacao",
+  "couleur": "#0f766e",
+  "couleur_fonce": "#134e4a",
+  "accent": "#ea580c",
+  "sigles": [
+   "Cacao",
+   "Café",
+   "Traçabilité"
+  ]
+ },
+ "document": {
+  "type": "dossier",
+  "kicker": "DOSSIER DE TRAÇABILITÉ ET DE DILIGENCE",
+  "titre": "Lot LOT-26-118 — cacao",
+  "sous_titre": "Dossier remis à Ivoire Cacao Export SA pour sa déclaration de diligence au titre du règlement européen sur la déforestation",
+  "reference": "DIL-2026-118",
+  "date": "27 novembre 2026",
+  "destinataire_court": "Ivoire Cacao Export SA — service qualité et conformité",
+  "confidentialite": "Document confidentiel",
+  "fichier": "BM-11 - Demo - Dossier de diligence LOT-26-118"
+ },
+ "blocs": [
+  {
+   "h1": "Synthèse"
+  },
+  {
+   "p": "Le lot LOT-26-118 réunit 24 512 kg de fèves de cacao achetés du 3 au 21 novembre 2026 auprès de 12 producteurs de la section d'Okrouyo, tous porteurs d'une carte du producteur activée. Les 12 parcelles d'origine sont géolocalisées sauf une. **61.6 %** du volume provient de parcelles à risque faible."
+  },
+  {
+   "chiffres": [
+    {
+     "valeur": "24 512 kg",
+     "libelle": "Poids du lot"
+    },
+    {
+     "valeur": "12",
+     "libelle": "Parcelles d'origine"
+    },
+    {
+     "valeur": "1 536 kg",
+     "libelle": "Volume exclu (risque élevé)"
+    },
+    {
+     "valeur": "61.6 %",
+     "libelle": "Volume à risque faible"
+    }
+   ]
+  },
+  {
+   "encadre": {
+    "titre": "Décision de la coopérative",
+    "texte": "Lot livrable après exclusion des volumes à risque élevé et levée des points à vérifier. Le volume de la parcelle PAR-52066 (plantation de 2022) est retiré du lot et isolé au magasin ; les quatre points à vérifier sont levés avant le 5 décembre 2026."
+   }
+  },
+  {
+   "h1": "Informations du lot"
+  },
+  {
+   "kv": [
+    [
+     "Produit",
+     "Fèves de cacao, grade 1"
+    ],
+    [
+     "Quantité",
+     "24 512 kg, 192 sacs de 64 kg"
+    ],
+    [
+     "Pays et région de production",
+     "Côte d'Ivoire — région de la Nawa, sous-préfecture d'Okrouyo"
+    ],
+    [
+     "Période de récolte",
+     "Campagne principale 2026-2027, novembre 2026"
+    ],
+    [
+     "Fournisseur",
+     "Coopérative Agricole Nawa Horizon (CANAH-COOP CA), Soubré"
+    ],
+    [
+     "Scellés",
+     "SNT-418230 à SNT-418421"
+    ],
+    [
+     "Connaissement",
+     "CNT-26-48117"
+    ],
+    [
+     "Exportateur",
+     "Ivoire Cacao Export SA"
+    ]
+   ]
+  },
+  {
+   "h1": "Analyse de risque par parcelle"
+  },
+  {
+   "tableau": {
+    "entetes": [
+     "Parcelle",
+     "Producteur",
+     "ha",
+     "Relevé",
+     "Plantation",
+     "kg",
+     "Risque"
+    ],
+    "lignes": [
+     [
+      "PAR-52011",
+      "Kouassi Ange",
+      "3,2",
+      "polygone",
+      "2009",
+      "2 304",
+      "Faible"
+     ],
+     [
+      "PAR-52018",
+      "Bamba Mariam",
+      "2,1",
+      "point",
+      "2014",
+      "1 472",
+      "Faible"
+     ],
+     [
+      "PAR-52023",
+      "Zadi Jules",
+      "5,4",
+      "polygone",
+      "2003",
+      "3 840",
+      "Faible"
+     ],
+     [
+      "PAR-52031",
+      "Gnahoré Clémentine",
+      "1,6",
+      "point",
+      "2017",
+      "1 088",
+      "Faible"
+     ],
+     [
+      "PAR-52040",
+      "Traoré Lacina",
+      "4,8",
+      "point",
+      "2011",
+      "3 136",
+      "À vérifier"
+     ],
+     [
+      "PAR-52044",
+      "Séri Odette",
+      "2,7",
+      "polygone",
+      "2019",
+      "1 728",
+      "À vérifier"
+     ],
+     [
+      "PAR-52052",
+      "Ouattara Issa",
+      "3,9",
+      "polygone",
+      "2006",
+      "2 560",
+      "Faible"
+     ],
+     [
+      "PAR-52058",
+      "Dago Bakary",
+      "1,2",
+      "aucun",
+      "2012",
+      "768",
+      "À vérifier"
+     ],
+     [
+      "PAR-52066",
+      "Konan Aya",
+      "2,4",
+      "polygone",
+      "2022",
+      "1 536",
+      "Élevé"
+     ],
+     [
+      "PAR-52071",
+      "Coulibaly Moussa",
+      "3,5",
+      "polygone",
+      "2001",
+      "2 240",
+      "À vérifier"
+     ],
+     [
+      "PAR-52079",
+      "Tapé Rosalie",
+      "2,9",
+      "polygone",
+      "2015",
+      "1 856",
+      "Faible"
+     ],
+     [
+      "PAR-52085",
+      "Gueu Siaka",
+      "3,1",
+      "point",
+      "2008",
+      "1 984",
+      "Faible"
+     ]
+    ],
+    "num": [
+     2,
+     5
+    ],
+    "largeurs": [
+     2.4,
+     3.8,
+     1.2,
+     2,
+     2.2,
+     2,
+     2.2
+    ],
+    "total": [
+     "Total",
+     "",
+     "",
+     "",
+     "",
+     "24 512",
+     ""
+    ]
+   }
+  },
+  {
+   "tableau": {
+    "entetes": [
+     "Parcelle",
+     "Motifs"
+    ],
+    "lignes": [
+     [
+      "PAR-52040",
+      "polygone exigé au-delà de 4 ha"
+     ],
+     [
+      "PAR-52044",
+      "lisière de forêt classée"
+     ],
+     [
+      "PAR-52058",
+      "parcelle non géolocalisée"
+     ],
+     [
+      "PAR-52066",
+      "plantation postérieure au 31 décembre 2020"
+     ],
+     [
+      "PAR-52071",
+      "droit d'usage du sol non documenté"
+     ]
+    ],
+    "num": [],
+    "largeurs": [
+     3,
+     12
+    ],
+    "titre": "Motifs relevés"
+   }
+  },
+  {
+   "secteurs": {
+    "libelles": [
+     "Risque faible",
+     "À vérifier",
+     "Risque élevé"
+    ],
+    "valeurs": [
+     15104,
+     7872,
+     1536
+    ]
+   },
+   "titre": "Répartition du volume par niveau de risque (kg)"
+  },
+  {
+   "h1": "Mesures d'atténuation"
+  },
+  {
+   "tableau": {
+    "entetes": [
+     "Point",
+     "Mesure",
+     "Responsable",
+     "Échéance"
+    ],
+    "lignes": [
+     [
+      "PAR-52066 — plantation de 2022",
+      "Volume exclu du lot et isolé ; enquête interne sur l'origine",
+      "Direction",
+      "Fait le 26 novembre"
+     ],
+     [
+      "PAR-52040 — 4,8 ha relevés par un point",
+      "Relevé du polygone par l'équipe GPS",
+      "Responsable traçabilité",
+      "2 décembre 2026"
+     ],
+     [
+      "PAR-52044 — lisière de forêt classée",
+      "Contrôle terrain et image satellitaire de 2020",
+      "Responsable traçabilité",
+      "4 décembre 2026"
+     ],
+     [
+      "PAR-52058 — parcelle non géolocalisée",
+      "Relevé GPS ; volume suspendu jusqu'au relevé",
+      "Délégué de section",
+      "3 décembre 2026"
+     ],
+     [
+      "PAR-52071 — foncier non documenté",
+      "Attestation du chef de village et du comité foncier",
+      "Délégué de section",
+      "5 décembre 2026"
+     ]
+    ],
+    "num": [],
+    "largeurs": [
+     4.6,
+     6,
+     3.4,
+     2.6
+    ]
+   }
+  },
+  {
+   "h1": "Attestation"
+  },
+  {
+   "p": "La Coopérative Agricole Nawa Horizon atteste que les volumes déclarés conformes dans le présent dossier proviennent des parcelles listées, achetés avec la carte du producteur et enregistrés dans le Système national de traçabilité. Les volumes à risque élevé sont exclus ; les points à vérifier sont levés selon le calendrier ci-dessus. La coopérative tient les pièces justificatives à la disposition de l'exportateur et de ses auditeurs pendant cinq ans [durée à vérifier dans le contrat d'achat]."
+  },
+  {
+   "signature": [
+    "Soubré, le 27 novembre 2026",
+    "Bernard Kouassi Yao, directeur"
+   ]
+  }
+ ]
+}

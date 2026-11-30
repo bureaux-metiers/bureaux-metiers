@@ -1,6 +1,6 @@
 {
   "name": "bureaux-metiers",
-  "description": "Bureaux Métiers de Strateis Partners — aperçus des dix bureaux de travail pour les cabinets et PME d'Afrique de l'Ouest francophone",
+  "description": "Bureaux Métiers de Strateis Partners — aperçus des douze bureaux de travail pour les cabinets et PME d'Afrique de l'Ouest francophone",
   "owner": {
     "name": "Bureaux Métiers — Strateis Partners",
     "email": "ceo@strateis.co"
@@ -55,6 +55,16 @@
       "name": "bm-10-apercu",
       "source": "./plugins/bm-10-apercu",
       "description": "BM-10 · Cabinets d'audit, d'expertise comptable et de commissariat aux comptes — aperçu : Dossier de commissariat aux comptes"
+    },
+    {
+      "name": "bm-11-apercu",
+      "source": "./plugins/bm-11-apercu",
+      "description": "BM-11 · Coopératives et exportateurs de cacao, café et anacarde — aperçu : Dossier de diligence d'un lot"
+    },
+    {
+      "name": "bm-12-apercu",
+      "source": "./plugins/bm-12-apercu",
+      "description": "BM-12 · Paie et gestion du personnel — aperçu : Livre de paie et déclarations"
     }
   ]
 }
