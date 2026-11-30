@@ -1,0 +1,162 @@
+{
+ "charte": {
+  "nom": "Atlantique Courtage Conseil",
+  "adresse": "Avenue Chardy, Plateau, Abidjan",
+  "contact": "+225 27 20 22 64 80 · courtage@atlantique-cc.ci",
+  "mentions": "Société de courtage d'assurances agréée — SARL",
+  "couleur": "#1e40af",
+  "couleur_fonce": "#172554",
+  "accent": "#0891b2",
+  "sigles": [
+   "Courtage",
+   "Entreprises et particuliers",
+   "Zone CIMA"
+  ]
+ },
+ "document": {
+  "type": "note",
+  "kicker": "COMPARATIF D'OFFRES",
+  "titre": "Multirisque entreprise 2027 — Kanaga Distribution SA",
+  "sous_titre": "Trois offres reçues pour l'entrepôt de Yopougon et le siège de Marcory",
+  "reference": "PLA-26-118",
+  "lieu_date": "Abidjan, le 30 novembre 2026",
+  "destinataire": [
+   "Kanaga Distribution SA",
+   "À l'attention du directeur administratif et financier",
+   "Zone 4, Marcory, Abidjan"
+  ],
+  "fichier": "BM-07 - Demo - Comparatif multirisque Kanaga Distribution"
+ },
+ "blocs": [
+  {
+   "p": "Nous avons consulté cinq compagnies ; trois ont répondu. **Nous recommandons l'offre de l'Assureur C** : elle couvre les marchandises sous froid, qui représentent 40 % de votre stock et étaient exclues de votre contrat actuel, pour une prime supérieure de 3 560 000 FCFA à l'offre la moins chère, et sa franchise maximale est la plus basse."
+  },
+  {
+   "tableau": {
+    "entetes": [
+     "Élément",
+     "Assureur C",
+     "Assureur A",
+     "Assureur B"
+    ],
+    "lignes": [
+     [
+      "Garanties",
+      "Tous risques sauf, pertes d'exploitation 18 mois, marchandises sous froid incluses",
+      "Incendie, explosion, dégâts des eaux, vol, bris de machine, pertes d'exploitation 12 mois",
+      "Incendie, explosion, dégâts des eaux, vol ; bris de machine en option"
+     ],
+     [
+      "Franchise",
+      "5 % du sinistre, minimum 500 000, maximum 3 000 000",
+      "10 % du sinistre, minimum 500 000, maximum 5 000 000",
+      "10 % du sinistre, minimum 1 000 000"
+     ],
+     [
+      "Prime TTC (FCFA)",
+      "19 980 000",
+      "18 750 000",
+      "16 420 000"
+     ],
+     [
+      "Réserves",
+      "Prime en hausse de 7 % sur l'expirant",
+      "Pertes d'exploitation limitées à 12 mois",
+      "Bris de machine non inclus; Exclusion des marchandises sous froid"
+     ],
+     [
+      "Score pondéré / 100",
+      "83,6",
+      "77,9",
+      "67,0"
+     ]
+    ],
+    "num": [],
+    "largeurs": [
+     3,
+     4.5,
+     4.5,
+     4.5
+    ]
+   }
+  },
+  {
+   "tableau": {
+    "entetes": [
+     "Critère",
+     "Poids",
+     "Assureur C",
+     "Assureur A",
+     "Assureur B"
+    ],
+    "lignes": [
+     [
+      "Étendue des garanties",
+      "35",
+      "5",
+      "4",
+      "3"
+     ],
+     [
+      "Franchises",
+      "20",
+      "4",
+      "3",
+      "2"
+     ],
+     [
+      "Prix",
+      "25",
+      "4,11",
+      "4,38",
+      "5,0"
+     ],
+     [
+      "Qualité de gestion des sinistres",
+      "15",
+      "3",
+      "4",
+      "3"
+     ],
+     [
+      "Solidité de l'assureur",
+      "5",
+      "3",
+      "4",
+      "4"
+     ]
+    ],
+    "num": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "largeurs": [
+     6,
+     1.6,
+     3,
+     3,
+     3
+    ],
+    "titre": "Notation (notes sur 5)"
+   }
+  },
+  {
+   "h3": "Points à négocier avant placement"
+  },
+  {
+   "puces": [
+    "Ramener la franchise minimale de l'offre retenue à 300 000 FCFA pour les sinistres de dégâts des eaux.",
+    "Obtenir une clause d'ajustement automatique des capitaux marchandises en haute saison (+25 %).",
+    "Paiement de la prime en deux fractions sans majoration."
+   ]
+  },
+  {
+   "signature": [
+    "Pour Atlantique Courtage Conseil",
+    "Adjoua Kouamé, chargée de clientèle"
+   ]
+  }
+ ]
+}

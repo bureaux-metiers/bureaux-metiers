@@ -1,0 +1,60 @@
+{
+  "name": "bureaux-metiers",
+  "description": "Bureaux Métiers de Strateis Partners — aperçus des dix bureaux de travail pour les cabinets et PME d'Afrique de l'Ouest francophone",
+  "owner": {
+    "name": "Bureaux Métiers — Strateis Partners",
+    "email": "ceo@strateis.co"
+  },
+  "plugins": [
+    {
+      "name": "bm-01-apercu",
+      "source": "./plugins/bm-01-apercu",
+      "description": "BM-01 · Projets et ONG financés par des bailleurs — aperçu : Rapport financier au bailleur"
+    },
+    {
+      "name": "bm-02-apercu",
+      "source": "./plugins/bm-02-apercu",
+      "description": "BM-02 · Entreprises de BTP soumissionnaires — aperçu : Analyse de conformité d'un DAO"
+    },
+    {
+      "name": "bm-03-apercu",
+      "source": "./plugins/bm-03-apercu",
+      "description": "BM-03 · Organismes de formation — aperçu : Rapport de fin de formation"
+    },
+    {
+      "name": "bm-04-apercu",
+      "source": "./plugins/bm-04-apercu",
+      "description": "BM-04 · Cabinets d'avocats et de conseil juridique — aperçu : Chronologie et synthèse de dossier"
+    },
+    {
+      "name": "bm-05-apercu",
+      "source": "./plugins/bm-05-apercu",
+      "description": "BM-05 · Transitaires et commissionnaires en douane — aperçu : Liquidation des droits de douane"
+    },
+    {
+      "name": "bm-06-apercu",
+      "source": "./plugins/bm-06-apercu",
+      "description": "BM-06 · Administrateurs de biens et agences immobilières — aperçu : Compte rendu au propriétaire"
+    },
+    {
+      "name": "bm-07-apercu",
+      "source": "./plugins/bm-07-apercu",
+      "description": "BM-07 · Courtiers d'assurance — aperçu : Comparatif d'offres d'assurance"
+    },
+    {
+      "name": "bm-08-apercu",
+      "source": "./plugins/bm-08-apercu",
+      "description": "BM-08 · Architectes et bureaux d'études — aperçu : Compte rendu de chantier"
+    },
+    {
+      "name": "bm-09-apercu",
+      "source": "./plugins/bm-09-apercu",
+      "description": "BM-09 · Consultants, coachs et formateurs en ligne — aperçu : Proposition commerciale"
+    },
+    {
+      "name": "bm-10-apercu",
+      "source": "./plugins/bm-10-apercu",
+      "description": "BM-10 · Cabinets d'audit, d'expertise comptable et de commissariat aux comptes — aperçu : Dossier de commissariat aux comptes"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "bm-07-apercu",
+  "version": "4.0.0",
+  "description": "Aperçu du Bureau Métier BM-07 — Courtiers d'assurance : une skill de démonstration (Comparatif d'offres d'assurance).",
+  "author": {
+    "name": "Bureaux Métiers — Strateis Partners",
+    "email": "ceo@strateis.co"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "bureaux-metiers",
+    "afrique-de-l-ouest",
+    "ohada",
+    "bm-07"
+  ]
+}

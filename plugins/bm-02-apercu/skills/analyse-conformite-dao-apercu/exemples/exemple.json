@@ -1,0 +1,331 @@
+{
+ "charte": {
+  "nom": "Batiland Services SARL",
+  "adresse": "Zone industrielle de Yopougon, Abidjan",
+  "contact": "+225 27 23 46 70 15 · marches@batiland.ci",
+  "mentions": "SARL au capital de 50 000 000 FCFA — Entreprise de bâtiment et travaux publics, agrément catégorie C",
+  "couleur": "#ea580c",
+  "couleur_fonce": "#c2410c",
+  "accent": "#0f766e",
+  "sigles": [
+   "Bâtiment",
+   "Travaux publics",
+   "Marchés publics"
+  ]
+ },
+ "document": {
+  "type": "rapport",
+  "kicker": "ANALYSE DE DOSSIER · GO / NO-GO",
+  "titre": "Construction du lycée moderne de Sinfra",
+  "sous_titre": "Appel d'offres national n° AON 2026-117 — Ministère de l'Éducation nationale, lot unique",
+  "reference": "AO-F-2026-117",
+  "date": "30 novembre 2026",
+  "destinataire_court": "Pour décision : Bakary Konaté, directeur général",
+  "confidentialite": "Usage interne",
+  "fichier": "BM-02 - Demo - Analyse DAO lycee de Sinfra"
+ },
+ "blocs": [
+  {
+   "h1": "Décision proposée"
+  },
+  {
+   "chiffres": [
+    {
+     "valeur": "GO sous conditions",
+     "libelle": "Recommandation"
+    },
+    {
+     "valeur": "68 / 100",
+     "libelle": "Score pondéré"
+    },
+    {
+     "valeur": "2",
+     "libelle": "Points à régler avant dépôt"
+    },
+    {
+     "valeur": "18 déc.",
+     "libelle": "Date de dépôt"
+    }
+   ]
+  },
+  {
+   "p": "Batiland satisfait tous les critères de qualification avec une marge confortable. Deux points doivent être réglés avant le dépôt : la caution de soumission n'est pas encore émise et l'attestation CNPS expire le 10 décembre, avant la date de dépôt. Sous ces deux conditions, la direction est invitée à valider la réponse."
+  },
+  {
+   "h1": "Fiche du marché"
+  },
+  {
+   "kv": [
+    [
+     "Maître d'ouvrage",
+     "Ministère de l'Éducation nationale et de l'Alphabétisation"
+    ],
+    [
+     "Financement",
+     "Budget de l'État, exercice 2027"
+    ],
+    [
+     "Objet",
+     "Construction de 16 salles de classe, bloc administratif, laboratoires, sanitaires et clôture"
+    ],
+    [
+     "Montant estimé",
+     "Non publié ; estimation interne 1,32 milliard FCFA TTC"
+    ],
+    [
+     "Dépôt des offres",
+     "18 décembre 2026 à 10 h, salle des marchés de la DMP"
+    ],
+    [
+     "Validité des offres",
+     "120 jours"
+    ],
+    [
+     "Caution de soumission",
+     "15 000 000 FCFA, garantie bancaire, valable 150 jours"
+    ],
+    [
+     "Délai d'exécution",
+     "10 mois maximum"
+    ],
+    [
+     "Visite de site",
+     "Obligatoire, réalisée le 26 novembre (attestation obtenue)"
+    ]
+   ]
+  },
+  {
+   "h1": "Qualification"
+  },
+  {
+   "tableau": {
+    "entetes": [
+     "Critère",
+     "Exigé",
+     "Batiland",
+     "Conforme"
+    ],
+    "lignes": [
+     [
+      "Chiffre d'affaires moyen des 3 dernières années (FCFA)",
+      "900 000 000",
+      "1 480 000 000",
+      "Oui"
+     ],
+     [
+      "Marchés similaires réalisés en 5 ans (nombre)",
+      "2",
+      "3",
+      "Oui"
+     ],
+     [
+      "Ligne de crédit ou trésorerie disponible (FCFA)",
+      "150 000 000",
+      "200 000 000",
+      "Oui"
+     ],
+     [
+      "Conducteur de travaux : années d'expérience",
+      "8",
+      "11",
+      "Oui"
+     ],
+     [
+      "Délai d'exécution proposé (mois)",
+      "10",
+      "9",
+      "Oui"
+     ]
+    ],
+    "num": [
+     1,
+     2
+    ],
+    "largeurs": [
+     7.4,
+     3.2,
+     3.2,
+     2.2
+    ]
+   }
+  },
+  {
+   "tableau": {
+    "entetes": [
+     "Pièce",
+     "Validité",
+     "Statut au 18 décembre"
+    ],
+    "lignes": [
+     [
+      "Attestation de régularité fiscale",
+      "2027-03-31",
+      "Conforme"
+     ],
+     [
+      "Attestation CNPS",
+      "2026-12-10",
+      "Périmée au dépôt"
+     ],
+     [
+      "Registre du commerce",
+      "—",
+      "Conforme"
+     ],
+     [
+      "Caution de soumission (15 000 000 FCFA, 120 jours)",
+      "—",
+      "Manquante"
+     ],
+     [
+      "Attestation de visite de site",
+      "—",
+      "Conforme"
+     ],
+     [
+      "Agrément technique BTP catégorie C",
+      "2027-06-30",
+      "Conforme"
+     ]
+    ],
+    "num": [],
+    "largeurs": [
+     8.6,
+     3,
+     4.6
+    ],
+    "titre": "Pièces administratives"
+   }
+  },
+  {
+   "h1": "Pièges relevés dans le dossier"
+  },
+  {
+   "puces": [
+    "Le bordereau des prix comporte 214 lignes : tout ajout ou modification d'unité entraîne le rejet (IS 14.3).",
+    "Les sous-détails des 20 prix principaux sont exigés et serviront à détecter une offre anormalement basse.",
+    "Pénalités de retard de 1/1000 du montant par jour, plafonnées à 10 % : le délai de 9 mois proposé doit tenir compte de la saison des pluies.",
+    "Paiement à 90 jours après réception des décomptes : besoin de trésorerie à intégrer au coefficient de vente.",
+    "Retenue de garantie de 5 % libérée à la réception définitive, un an après la provisoire."
+   ]
+  },
+  {
+   "h1": "Notation et planning"
+  },
+  {
+   "tableau": {
+    "entetes": [
+     "Facteur",
+     "Poids",
+     "Note (0-5)",
+     "Points"
+    ],
+    "lignes": [
+     [
+      "Marge prévisionnelle",
+      "25",
+      "3",
+      "15"
+     ],
+     [
+      "Capacité de l'équipe et du matériel à la date de démarrage",
+      "20",
+      "4",
+      "16"
+     ],
+     [
+      "Expérience similaire",
+      "20",
+      "4",
+      "16"
+     ],
+     [
+      "Risque de paiement du maître d'ouvrage",
+      "15",
+      "3",
+      "9"
+     ],
+     [
+      "Concurrence attendue",
+      "10",
+      "2",
+      "4"
+     ],
+     [
+      "Intérêt stratégique (région, client)",
+      "10",
+      "4",
+      "8"
+     ]
+    ],
+    "num": [
+     1,
+     2,
+     3
+    ],
+    "largeurs": [
+     8.4,
+     2,
+     2.6,
+     2.6
+    ],
+    "total": [
+     "Score",
+     "100",
+     "",
+     "68"
+    ]
+   }
+  },
+  {
+   "gantt": {
+    "taches": [
+     {
+      "nom": "Renouvellement attestation CNPS",
+      "debut": "2026-12-01",
+      "fin": "2026-12-05"
+     },
+     {
+      "nom": "Caution de soumission (banque)",
+      "debut": "2026-12-01",
+      "fin": "2026-12-08"
+     },
+     {
+      "nom": "Métrés et sous-détails des prix",
+      "debut": "2026-12-01",
+      "fin": "2026-12-11"
+     },
+     {
+      "nom": "Mémoire technique et planning",
+      "debut": "2026-12-03",
+      "fin": "2026-12-12"
+     },
+     {
+      "nom": "Relecture croisée et signatures",
+      "debut": "2026-12-14",
+      "fin": "2026-12-16"
+     },
+     {
+      "nom": "Dépôt (la veille)",
+      "debut": "2026-12-17",
+      "fin": "2026-12-17",
+      "jalon": true
+     }
+    ]
+   },
+   "titre": "Planning de préparation de l'offre"
+  },
+  {
+   "signature": [
+    [
+     "Préparé par",
+     "Ing. Fatoumata Coulibaly, bureau des marchés"
+    ],
+    [
+     "Décision",
+     "Bakary Konaté, directeur général"
+    ]
+   ]
+  }
+ ]
+}

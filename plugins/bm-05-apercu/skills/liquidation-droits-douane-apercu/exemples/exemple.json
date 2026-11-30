@@ -1,0 +1,130 @@
+{
+ "charte": {
+  "nom": "Comoé Logistique Transit",
+  "adresse": "Zone portuaire, boulevard de Vridi, Abidjan",
+  "contact": "+225 27 21 75 33 10 · operations@comoe-transit.ci",
+  "mentions": "SARL — Commissionnaire en douane agréé",
+  "couleur": "#0369a1",
+  "couleur_fonce": "#0c4a6e",
+  "accent": "#f97316",
+  "sigles": [
+   "Transit",
+   "Dédouanement",
+   "Logistique portuaire"
+  ]
+ },
+ "document": {
+  "type": "note",
+  "kicker": "LIQUIDATION ESTIMATIVE",
+  "titre": "Estimation des droits et taxes — conteneur MSCU 6953096",
+  "sous_titre": "Riviera Pharma SA — consommables médicaux et médicaments, connaissement MEDU 4471 0293",
+  "reference": "Dossier CLT-26-0581",
+  "lieu_date": "Abidjan, le 30 novembre 2026",
+  "destinataire": [
+   "Riviera Pharma SA",
+   "Service des achats importés",
+   "Zone 4, Marcory, Abidjan"
+  ],
+  "fichier": "BM-05 - Demo - Liquidation estimative CLT-26-0581"
+ },
+ "blocs": [
+  {
+   "p": "Valeur FOB de 58 300 EUR, fret maritime de 2 450 EUR, assurance forfaitaire de 0,5 %, cours de 655,957 FCFA pour un euro. Le montant estimé des droits et taxes est de **6 295 164 FCFA**, soit 15,7 % de la valeur en douane."
+  },
+  {
+   "tableau": {
+    "entetes": [
+     "Position",
+     "Désignation",
+     "Valeur CAF",
+     "DD",
+     "RS + PCS + PC",
+     "TVA",
+     "Total"
+    ],
+    "lignes": [
+     [
+      "3004.90",
+      "Médicaments conditionnés pour la vente au détail",
+      "26 515 906",
+      "1 325 795 (5 %)",
+      "609 866",
+      "Exonéré",
+      "1 935 661"
+     ],
+     [
+      "9018.39",
+      "Seringues, aiguilles et cathéters",
+      "6 319 853",
+      "315 993 (5 %)",
+      "145 357",
+      "1 220 617",
+      "1 681 967"
+     ],
+     [
+      "3005.90",
+      "Pansements et articles analogues",
+      "4 396 420",
+      "439 642 (10 %)",
+      "101 117",
+      "888 692",
+      "1 429 451"
+     ],
+     [
+      "4015.19",
+      "Gants en caoutchouc",
+      "2 816 456",
+      "563 291 (20 %)",
+      "64 779",
+      "620 015",
+      "1 248 085"
+     ]
+    ],
+    "num": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "largeurs": [
+     1.8,
+     4.6,
+     2.3,
+     2.3,
+     2,
+     1.9,
+     2.1
+    ],
+    "total": [
+     "",
+     "Total",
+     "40 048 635",
+     "2 644 721",
+     "921 119",
+     "2 729 324",
+     "6 295 164"
+    ]
+   }
+  },
+  {
+   "encadre": {
+    "titre": "Réserves",
+    "puces": [
+     "Le classement des seringues (9018.39) suppose des seringues sans aiguille fixe ; avec aiguille, la position et le taux peuvent différer : fiche technique demandée au fournisseur.",
+     "L'exonération de TVA des médicaments suppose l'autorisation de mise sur le marché de chaque spécialité : liste à fournir.",
+     "Le cours retenu sera celui du jour d'enregistrement de la déclaration."
+    ]
+   }
+  },
+  {
+   "p": "Les taux de droits et taxes de l'exemple (droit de douane selon la catégorie du tarif extérieur commun CEDEAO, redevance statistique, prélèvements communautaires, TVA) sont des valeurs de démonstration [à vérifier] : chaque taux est lu dans le tarif et la loi de finances en vigueur du pays, chargés dans le projet."
+  },
+  {
+   "signature": [
+    "Pour Comoé Logistique Transit",
+    "Nadège Tano, déclarante en douane"
+   ]
+  }
+ ]
+}

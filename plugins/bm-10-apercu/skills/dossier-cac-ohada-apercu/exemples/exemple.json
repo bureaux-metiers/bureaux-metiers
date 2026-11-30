@@ -1,0 +1,400 @@
+{
+ "charte": {
+  "nom": "Kora Audit & Expertise",
+  "adresse": "Immeuble Les Arcades, Plateau, Abidjan",
+  "contact": "+225 27 20 33 18 42 · cabinet@kora-audit.ci",
+  "mentions": "Société d'expertise comptable inscrite au tableau de l'Ordre — Commissariat aux comptes",
+  "couleur": "#5b21b6",
+  "couleur_fonce": "#3b0764",
+  "accent": "#10b981",
+  "sigles": [
+   "Audit",
+   "Expertise comptable",
+   "OHADA · SYSCOHADA"
+  ]
+ },
+ "document": {
+  "type": "rapport",
+  "kicker": "COMMISSARIAT AUX COMPTES · PLANIFICATION",
+  "titre": "Mémorandum de planification",
+  "sous_titre": "Ivoire Agro Export SA — exercice clos le 31 décembre 2026",
+  "reference": "Mission M26-201 · version 01",
+  "date": "30 novembre 2026",
+  "destinataire_court": "Pour validation : Ousmane Bamba, EC, associé signataire",
+  "confidentialite": "Document de travail confidentiel",
+  "fichier": "BM-10 - Demo - Memorandum de planification Ivoire Agro Export"
+ },
+ "blocs": [
+  {
+   "h1": "Synthèse"
+  },
+  {
+   "p": "Ivoire Agro Export SA exporte du cacao et de l'anacarde transformés depuis San-Pedro. Le cabinet en est commissaire aux comptes depuis l'exercice 2024, pour six exercices (désignation par l'assemblée générale ordinaire, articles 702 et 705 de l'Acte uniforme). L'exercice 2026 est marqué par une hausse de 31 % du chiffre d'affaires, l'entrée en service d'une deuxième ligne de décorticage et un emprunt bancaire de 2,4 milliards FCFA."
+  },
+  {
+   "chiffres": [
+    {
+     "valeur": "18,4 Md",
+     "libelle": "Chiffre d'affaires prévisionnel 2026"
+    },
+    {
+     "valeur": "92 M",
+     "libelle": "Seuil de signification"
+    },
+    {
+     "valeur": "64,4 M",
+     "libelle": "Seuil de planification"
+    },
+    {
+     "valeur": "640 h",
+     "libelle": "Budget d'heures"
+    }
+   ]
+  },
+  {
+   "encadre": {
+    "titre": "Points soumis à l'associé",
+    "puces": [
+     "Base du seuil : chiffre d'affaires à 0,5 %, le résultat étant volatil (prix du cacao).",
+     "Trois risques significatifs : séparation des exercices sur les ventes export, évaluation des stocks de cacao, provisions pour litiges sociaux.",
+     "Recours à un expert pour l'inventaire des stocks en magasin portuaire au 31 décembre."
+    ]
+   }
+  },
+  {
+   "h1": "L'entité et son environnement"
+  },
+  {
+   "kv": [
+    [
+     "Forme et capital",
+     "SA avec conseil d'administration, capital de 1 500 000 000 FCFA"
+    ],
+    [
+     "Activité",
+     "Achat, transformation et export de cacao et d'anacarde"
+    ],
+    [
+     "Effectif",
+     "412 salariés permanents, 1 150 saisonniers en campagne"
+    ],
+    [
+     "Système comptable",
+     "SYSCOHADA révisé, progiciel intégré, clôture mensuelle"
+    ],
+    [
+     "Commissaire suppléant",
+     "Mariam Koné, EC"
+    ]
+   ]
+  },
+  {
+   "h2": "Faits marquants de l'exercice"
+  },
+  {
+   "puces": [
+    "Mise en service en juin 2026 de la ligne de décorticage n° 2 (investissement de 3,1 milliards FCFA).",
+    "Emprunt de 2,4 milliards FCFA sur sept ans auprès d'une banque de la place, assorti de deux engagements financiers (ratio d'endettement et couverture du service de la dette).",
+    "Contrôle fiscal sur les exercices 2023 et 2024, notifié en septembre 2026.",
+    "Remplacement du directeur administratif et financier en août 2026."
+   ]
+  },
+  {
+   "h1": "Seuils de signification"
+  },
+  {
+   "tableau": {
+    "entetes": [
+     "Base",
+     "Montant (FCFA)",
+     "Fourchette usuelle",
+     "Seuil obtenu (FCFA)"
+    ],
+    "lignes": [
+     [
+      "Chiffre d'affaires",
+      "18 400 000 000",
+      "0,5 à 1 %",
+      "92 000 000 à 184 000 000"
+     ],
+     [
+      "Total du bilan",
+      "14 900 000 000",
+      "1 à 2 %",
+      "149 000 000 à 298 000 000"
+     ],
+     [
+      "Résultat avant impôt",
+      "1 210 000 000",
+      "5 à 10 %",
+      "60 500 000 à 121 000 000"
+     ],
+     [
+      "Capitaux propres",
+      "6 300 000 000",
+      "1 à 2 %",
+      "63 000 000 à 126 000 000"
+     ]
+    ],
+    "num": [
+     1,
+     3
+    ],
+    "largeurs": [
+     5,
+     4,
+     3.5,
+     5
+    ]
+   }
+  },
+  {
+   "tableau": {
+    "entetes": [
+     "Seuil retenu",
+     "Montant (FCFA)",
+     "Mode de calcul"
+    ],
+    "lignes": [
+     [
+      "Seuil de signification",
+      "92 000 000",
+      "0,5 % du chiffre d'affaires"
+     ],
+     [
+      "Seuil de planification",
+      "64 400 000",
+      "70 % du seuil de signification"
+     ],
+     [
+      "Anomalies insignifiantes",
+      "4 600 000",
+      "5 % du seuil de signification"
+     ]
+    ],
+    "num": [
+     1
+    ],
+    "largeurs": [
+     5,
+     4,
+     7
+    ]
+   }
+  },
+  {
+   "p": "Le chiffre d'affaires est retenu comme base : c'est l'indicateur suivi par le conseil et les prêteurs, et le résultat dépend fortement du cours du cacao. Le seuil sera revu à la phase finale si le chiffre d'affaires réel s'écarte de plus de 10 % de la prévision."
+  },
+  {
+   "h1": "Risques et réponses"
+  },
+  {
+   "tableau": {
+    "entetes": [
+     "Cycle",
+     "Risque inhérent",
+     "Contrôle interne",
+     "Risque significatif",
+     "Réponse prévue"
+    ],
+    "lignes": [
+     [
+      "Ventes export",
+      "Élevé",
+      "Moyen",
+      "Séparation des exercices",
+      "Tests de cut-off sur les connaissements des 15 derniers et 15 premiers jours"
+     ],
+     [
+      "Stocks",
+      "Élevé",
+      "Moyen",
+      "Existence et évaluation",
+      "Observation de l'inventaire avec expert, tests de coût de revient"
+     ],
+     [
+      "Personnel",
+      "Moyen",
+      "Faible",
+      "Provisions pour litiges",
+      "Confirmation des avocats, revue des procès-verbaux d'inspection du travail"
+     ],
+     [
+      "Emprunts",
+      "Moyen",
+      "Bon",
+      "Respect des engagements",
+      "Recalcul des ratios, confirmation bancaire"
+     ],
+     [
+      "Fiscalité",
+      "Moyen",
+      "Moyen",
+      "Passif fiscal",
+      "Revue de la notification, appréciation de la provision"
+     ],
+     [
+      "Trésorerie",
+      "Faible",
+      "Bon",
+      "—",
+      "Confirmations bancaires, rapprochements"
+     ]
+    ],
+    "num": [],
+    "largeurs": [
+     2.6,
+     2.2,
+     2.2,
+     3.2,
+     6.4
+    ]
+   }
+  },
+  {
+   "barres": {
+    "libelles": [
+     "Ventes et clients",
+     "Stocks",
+     "Achats et fournisseurs",
+     "Personnel",
+     "Immobilisations",
+     "Trésorerie",
+     "Fiscalité",
+     "Capitaux propres"
+    ],
+    "valeurs": [
+     140,
+     120,
+     90,
+     80,
+     70,
+     50,
+     50,
+     40
+    ],
+    "unite": "h"
+   },
+   "titre": "Répartition du budget d'heures par cycle"
+  },
+  {
+   "h1": "Calendrier et équipe"
+  },
+  {
+   "gantt": {
+    "taches": [
+     {
+      "nom": "Planification",
+      "debut": "2026-11-02",
+      "fin": "2026-11-27"
+     },
+     {
+      "nom": "Intérim",
+      "debut": "2026-11-30",
+      "fin": "2026-12-18"
+     },
+     {
+      "nom": "Inventaire",
+      "debut": "2026-12-30",
+      "fin": "2026-12-31",
+      "jalon": true
+     },
+     {
+      "nom": "Final",
+      "debut": "2027-02-01",
+      "fin": "2027-03-05"
+     },
+     {
+      "nom": "Rapports",
+      "debut": "2027-03-08",
+      "fin": "2027-03-26"
+     },
+     {
+      "nom": "Conseil d'arrêté",
+      "debut": "2027-03-30",
+      "fin": "2027-03-31",
+      "jalon": true
+     }
+    ]
+   },
+   "titre": "Calendrier de la mission"
+  },
+  {
+   "tableau": {
+    "entetes": [
+     "Intervenant",
+     "Fonction",
+     "Heures",
+     "Taux (FCFA)",
+     "Montant (FCFA)"
+    ],
+    "lignes": [
+     [
+      "Ousmane Bamba, EC",
+      "Associé signataire",
+      "40",
+      "90 000",
+      "3 600 000"
+     ],
+     [
+      "Christelle Kouadio",
+      "Chef de mission",
+      "180",
+      "45 000",
+      "8 100 000"
+     ],
+     [
+      "Yao Konan",
+      "Auditeur",
+      "240",
+      "32 000",
+      "7 680 000"
+     ],
+     [
+      "Awa Diarra",
+      "Auditrice",
+      "180",
+      "25 000",
+      "4 500 000"
+     ]
+    ],
+    "num": [
+     2,
+     3,
+     4
+    ],
+    "largeurs": [
+     4.2,
+     3.6,
+     2,
+     3,
+     3.6
+    ],
+    "total": [
+     "Total",
+     "",
+     "640",
+     "",
+     "23 880 000"
+    ]
+   }
+  },
+  {
+   "p": "Les honoraires convenus dans la lettre de mission s'élèvent à 22 000 000 FCFA hors taxes ; l'écart de 1 880 000 FCFA avec le budget valorisé est absorbé par la réduction des heures d'intérim si le contrôle interne des ventes est confirmé."
+  },
+  {
+   "signature": [
+    [
+     "Préparé par",
+     "Christelle Kouadio, chef de mission",
+     "30 novembre 2026"
+    ],
+    [
+     "Validé par",
+     "Ousmane Bamba, EC, associé signataire",
+     "Date :"
+    ]
+   ]
+  }
+ ]
+}

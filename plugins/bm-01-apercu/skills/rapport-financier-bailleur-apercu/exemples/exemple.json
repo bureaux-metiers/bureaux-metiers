@@ -1,0 +1,321 @@
+{
+ "charte": {
+  "nom": "Horizon Sahel Développement",
+  "adresse": "Cocody Angré, 8e tranche, Abidjan",
+  "contact": "+225 27 22 52 37 41 · projets@horizon-sahel.org",
+  "mentions": "Bureau d'études en développement — projets en Côte d'Ivoire, au Mali et au Burkina Faso",
+  "couleur": "#0e7490",
+  "couleur_fonce": "#164e63",
+  "accent": "#ea580c",
+  "sigles": [
+   "Projets financés",
+   "Suivi-évaluation",
+   "Redevabilité"
+  ]
+ },
+ "document": {
+  "type": "rapport",
+  "kicker": "RAPPORT FINANCIER INTÉRIMAIRE",
+  "titre": "Projet PAR-JEUNES — troisième trimestre 2026",
+  "sous_titre": "Programme d'appui à l'insertion des jeunes et aux collectivités — période du 1er juillet au 30 septembre 2026",
+  "reference": "RFI-2026-T3",
+  "date": "30 octobre 2026",
+  "destinataire_court": "Transmis au chargé de projet du bailleur",
+  "confidentialite": "Rapport au bailleur",
+  "fichier": "BM-01 - Demo - Rapport financier interimaire T3 2026"
+ },
+ "blocs": [
+  {
+   "h1": "Synthèse"
+  },
+  {
+   "chiffres": [
+    {
+     "valeur": "72,5 %",
+     "libelle": "Exécution cumulée au 30 septembre"
+    },
+    {
+     "valeur": "75 %",
+     "libelle": "Rythme attendu"
+    },
+    {
+     "valeur": "330 M",
+     "libelle": "Dépenses du trimestre (FCFA)"
+    },
+    {
+     "valeur": "4",
+     "libelle": "Lignes à justifier"
+    }
+   ]
+  },
+  {
+   "p": "Au 30 septembre 2026, le projet a exécuté 72,5 % de son budget annuel de 1 314 000 000 FCFA, pour un rythme attendu de 75 %. Les travaux des centres de métiers sont en avance ; les kits d'installation et le renforcement des agents communaux accusent un retard lié à la passation des marchés. La trésorerie est suffisante pour le quatrième trimestre sous réserve du traitement de la demande de remboursement n° 7."
+  },
+  {
+   "h1": "Exécution par composante"
+  },
+  {
+   "tableau": {
+    "entetes": [
+     "Composante",
+     "Budget annuel",
+     "Trimestre",
+     "Cumul",
+     "Taux"
+    ],
+    "lignes": [
+     [
+      "C1 Insertion des jeunes",
+      "588 000 000",
+      "126 000 000",
+      "368 000 000",
+      "62,6 %"
+     ],
+     [
+      "C2 Appui aux collectivités",
+      "468 000 000",
+      "147 000 000",
+      "402 000 000",
+      "85,9 %"
+     ],
+     [
+      "C3 Gestion du projet",
+      "258 000 000",
+      "57 000 000",
+      "182 000 000",
+      "70,5 %"
+     ]
+    ],
+    "num": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "largeurs": [
+     5.6,
+     3,
+     2.8,
+     2.8,
+     2
+    ],
+    "total": [
+     "Total",
+     "1 314 000 000",
+     "330 000 000",
+     "952 000 000",
+     "72,5 %"
+    ]
+   }
+  },
+  {
+   "barres": {
+    "libelles": [
+     "C1 Insertion des jeunes",
+     "C2 Appui aux collectivités",
+     "C3 Gestion du projet"
+    ],
+    "valeurs": [
+     62.6,
+     85.9,
+     70.5
+    ],
+    "unite": "%"
+   },
+   "titre": "Taux d'exécution par composante (rythme attendu : 75 %)"
+  },
+  {
+   "tableau": {
+    "entetes": [
+     "Source",
+     "Budget annuel",
+     "Cumul",
+     "Taux"
+    ],
+    "lignes": [
+     [
+      "Bailleur",
+      "1 212 000 000",
+      "892 000 000",
+      "73,6 %"
+     ],
+     [
+      "État",
+      "102 000 000",
+      "60 000 000",
+      "58,8 %"
+     ]
+    ],
+    "num": [
+     1,
+     2,
+     3
+    ],
+    "largeurs": [
+     5,
+     4,
+     4,
+     3
+    ],
+    "titre": "Exécution par source de financement"
+   }
+  },
+  {
+   "h1": "Écarts à justifier"
+  },
+  {
+   "tableau": {
+    "entetes": [
+     "Ligne",
+     "Taux",
+     "Écart (pts)",
+     "Justification",
+     "Mesure"
+    ],
+    "lignes": [
+     [
+      "Kits d'installation des jeunes",
+      "33,9 %",
+      "-41,1",
+      "Appel d'offres relancé en août après un premier avis infructueux",
+      "Attribution prévue le 15 novembre, livraison en décembre"
+     ],
+     [
+      "Aménagement de 4 centres de métiers",
+      "92,6 %",
+      "+17,6",
+      "Avance de démarrage versée et rythme des travaux supérieur au planning",
+      "Aucune ; budget de l'année atteint en novembre"
+     ],
+     [
+      "Renforcement des agents communaux",
+      "27,1 %",
+      "-47,9",
+      "Calendrier des communes décalé par la rentrée administrative",
+      "Deux sessions regroupées en novembre"
+     ],
+     [
+      "Audit annuel et suivi-évaluation",
+      "25,0 %",
+      "-50,0",
+      "Audit annuel facturé à la remise du rapport",
+      "Paiement prévu en décembre"
+     ]
+    ],
+    "num": [],
+    "largeurs": [
+     4.6,
+     1.6,
+     1.8,
+     4.8,
+     4
+    ]
+   }
+  },
+  {
+   "h1": "Trésorerie et compte désigné"
+  },
+  {
+   "tableau": {
+    "entetes": [
+     "Élément",
+     "Montant (FCFA)"
+    ],
+    "lignes": [
+     [
+      "Solde au 1er juillet 2026",
+      "412 600 000"
+     ],
+     [
+      "Fonds reçus du bailleur (DRF n° 6)",
+      "298 400 000"
+     ],
+     [
+      "Contrepartie de l'État",
+      "35 000 000"
+     ],
+     [
+      "Dépenses du trimestre",
+      "−330 000 000"
+     ],
+     [
+      "Solde au 30 septembre 2026",
+      "416 000 000"
+     ]
+    ],
+    "num": [
+     1
+    ],
+    "largeurs": [
+     10,
+     6
+    ]
+   }
+  },
+  {
+   "p": "Le solde de clôture concorde avec les relevés bancaires du compte désigné et du compte de projet au 30 septembre (rapprochements en annexe). La demande de remboursement n° 7, déposée le 20 octobre, porte sur 241 300 000 FCFA."
+  },
+  {
+   "h1": "Prévisions et demandes"
+  },
+  {
+   "tableau": {
+    "entetes": [
+     "Composante",
+     "Octobre-décembre 2026",
+     "Janvier-mars 2027"
+    ],
+    "lignes": [
+     [
+      "C1 Insertion des jeunes",
+      "186 000 000",
+      "142 000 000"
+     ],
+     [
+      "C2 Appui aux collectivités",
+      "96 000 000",
+      "58 000 000"
+     ],
+     [
+      "C3 Gestion du projet",
+      "71 000 000",
+      "58 000 000"
+     ]
+    ],
+    "num": [
+     1,
+     2
+    ],
+    "largeurs": [
+     6.6,
+     5,
+     5
+    ],
+    "total": [
+     "Total",
+     "353 000 000",
+     "258 000 000"
+    ]
+   }
+  },
+  {
+   "puces": [
+    "Traitement de la demande de remboursement n° 7 avant le 15 novembre.",
+    "Avis de non-objection sur l'attribution du marché des kits d'installation.",
+    "Accord sur le report en 2027 de 20 000 000 FCFA du renforcement des agents communaux."
+   ]
+  },
+  {
+   "signature": [
+    [
+     "Le responsable administratif et financier",
+     "Mariam Sangaré"
+    ],
+    [
+     "La directrice des programmes",
+     "Aminata Diarra"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "charte": {
+  "nom": "Akwaba Gestion Immobilière",
+  "adresse": "Rue des Jardins, Cocody II Plateaux, Abidjan",
+  "contact": "+225 27 22 41 18 90 · gestion@akwaba-immo.ci",
+  "mentions": "SARL au capital de 10 000 000 FCFA — Administrateur de biens",
+  "couleur": "#15803d",
+  "couleur_fonce": "#14532d",
+  "accent": "#e11d48",
+  "sigles": [
+   "Gestion locative",
+   "Syndic",
+   "Transactions"
+  ]
+ },
+ "document": {
+  "type": "facture",
+  "kicker": "COMPTE RENDU DE GESTION",
+  "titre": "Compte rendu de gestion — novembre 2026",
+  "sous_titre": "Résidence Les Flamboyants, Cocody Riviera — mandat de gestion n° MG-2023-014",
+  "reference": "CRG-FLA-2026-11",
+  "lieu_date": "Abidjan, le 30 novembre 2026",
+  "destinataire": [
+   "SCI Les Palmiers",
+   "À l'attention de la gérante",
+   "Cocody II Plateaux, Abidjan"
+  ],
+  "fichier": "BM-06 - Demo - Compte rendu de gestion Flamboyants novembre 2026"
+ },
+ "blocs": [
+  {
+   "chiffres": [
+    {
+     "valeur": "85 %",
+     "libelle": "Taux de recouvrement"
+    },
+    {
+     "valeur": "90 %",
+     "libelle": "Taux d'occupation"
+    },
+    {
+     "valeur": "900 000 FCFA",
+     "libelle": "Impayés à ce jour"
+    },
+    {
+     "valeur": "2 395 860 FCFA",
+     "libelle": "Reversement du mois"
+    }
+   ]
+  },
+  {
+   "tableau": {
+    "entetes": [
+     "Lot",
+     "Locataire",
+     "Appelé",
+     "Encaissé",
+     "Reste dû"
+    ],
+    "lignes": [
+     [
+      "A01",
+      "Fanta Yao",
+      "350 000",
+      "350 000",
+      "—"
+     ],
+     [
+      "A02",
+      "Didier Kouamé",
+      "350 000",
+      "350 000",
+      "—"
+     ],
+     [
+      "A03",
+      "Société Atlas Conseil",
+      "520 000",
+      "520 000",
+      "—"
+     ],
+     [
+      "A04",
+      "Estelle Gnagne",
+      "350 000",
+      "0",
+      "700 000"
+     ],
+     [
+      "B01",
+      "Ibrahim Touré",
+      "400 000",
+      "400 000",
+      "—"
+     ],
+     [
+      "B02",
+      "Vacant",
+      "0",
+      "0",
+      "—"
+     ],
+     [
+      "B03",
+      "Aïcha Ouattara",
+      "400 000",
+      "200 000",
+      "200 000"
+     ],
+     [
+      "B04",
+      "Pharmacie des Flamboyants",
+      "680 000",
+      "680 000",
+      "—"
+     ],
+     [
+      "C01",
+      "Koffi Aka",
+      "300 000",
+      "300 000",
+      "—"
+     ],
+     [
+      "C02",
+      "Mariam Sylla",
+      "300 000",
+      "300 000",
+      "—"
+     ]
+    ],
+    "num": [
+     2,
+     3,
+     4
+    ],
+    "largeurs": [
+     1.4,
+     6,
+     3,
+     3,
+     3.2
+    ],
+    "total": [
+     "",
+     "Total",
+     "3 650 000",
+     "3 100 000",
+     "900 000"
+    ]
+   }
+  },
+  {
+   "tableau": {
+    "entetes": [
+     "Calcul du reversement",
+     "Montant (FCFA)"
+    ],
+    "lignes": [
+     [
+      "Loyers encaissés",
+      "3 100 000"
+     ],
+     [
+      "Honoraires de gestion (8 % des encaissements)",
+      "−248 000"
+     ],
+     [
+      "TVA sur honoraires (18 %)",
+      "−44 640"
+     ],
+     [
+      "Dépense : Réparation de la pompe du surpresseur",
+      "−185 000"
+     ],
+     [
+      "Dépense : Remplacement de deux serrures (B02 avant relocation)",
+      "−64 000"
+     ],
+     [
+      "Dépense : Nettoyage des parties communes (novembre)",
+      "−90 000"
+     ],
+     [
+      "Dépense : Électricité des parties communes",
+      "−72 500"
+     ]
+    ],
+    "num": [
+     1
+    ],
+    "largeurs": [
+     11,
+     5.6
+    ],
+    "total": [
+     "Reversement au propriétaire",
+     "2 395 860"
+    ]
+   }
+  },
+  {
+   "p": "Le reversement de **deux millions trois cent quatre-vingt-quinze mille huit cent soixante francs CFA** (2 395 860 FCFA) a été viré le 30 novembre sur le compte de la SCI."
+  },
+  {
+   "h3": "Impayés et points à décider"
+  },
+  {
+   "puces": [
+    "A04 (Estelle Gnagne) : deux mois impayés ; mise en demeure envoyée le 25 novembre, échéancier proposé par la locataire en cours d'examen.",
+    "B03 (Aïcha Ouattara) : paiement partiel de 200 000 FCFA, solde promis le 5 décembre.",
+    "B02 vacant depuis le 31 octobre : deux visites prévues ; loyer proposé de 400 000 FCFA à confirmer par la SCI.",
+    "Pompe du surpresseur réparée : remplacement complet recommandé en 2027 (devis de 1 450 000 FCFA joint)."
+   ]
+  },
+  {
+   "signature": [
+    "Pour Akwaba Gestion Immobilière",
+    "Didier Kouassi, gestionnaire"
+   ]
+  }
+ ]
+}

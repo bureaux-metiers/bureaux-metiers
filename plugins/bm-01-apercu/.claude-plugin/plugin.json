@@ -1,0 +1,16 @@
+{
+  "name": "bm-01-apercu",
+  "version": "4.0.0",
+  "description": "Aperçu du Bureau Métier BM-01 — Projets et ONG financés par des bailleurs : une skill de démonstration (Rapport financier au bailleur).",
+  "author": {
+    "name": "Bureaux Métiers — Strateis Partners",
+    "email": "ceo@strateis.co"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "bureaux-metiers",
+    "afrique-de-l-ouest",
+    "ohada",
+    "bm-01"
+  ]
+}

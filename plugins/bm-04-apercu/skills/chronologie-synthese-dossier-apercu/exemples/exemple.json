@@ -1,0 +1,213 @@
+{
+ "charte": {
+  "nom": "Cabinet Ébène Avocats",
+  "adresse": "Immeuble Alpha 2000, Plateau, Abidjan",
+  "contact": "+225 27 20 31 45 60 · contact@ebene-avocats.ci",
+  "mentions": "Société civile professionnelle d'avocats inscrite au Barreau de Côte d'Ivoire",
+  "couleur": "#8b1e3f",
+  "couleur_fonce": "#561228",
+  "accent": "#2f7ea3",
+  "sigles": [
+   "Conseil",
+   "Contentieux",
+   "Droit OHADA"
+  ]
+ },
+ "document": {
+  "type": "rapport",
+  "kicker": "NOTE DE SYNTHÈSE · CONFIDENTIEL",
+  "titre": "Lagune Matériaux c/ Bâtisseurs Réunis",
+  "sous_titre": "Impayé sur fournitures de béton prêt à l'emploi — chronologie et synthèse des pièces",
+  "reference": "Dossier 2026-0131",
+  "date": "30 novembre 2026",
+  "destinataire_court": "Pour Me Aïssata Koné, associée",
+  "confidentialite": "Couvert par le secret professionnel",
+  "fichier": "BM-04 - Demo - Chronologie dossier 2026-0131"
+ },
+ "blocs": [
+  {
+   "h1": "Synthèse"
+  },
+  {
+   "chiffres": [
+    {
+     "valeur": "74,6 M",
+     "libelle": "Principal réclamé (FCFA)"
+    },
+    {
+     "valeur": "23",
+     "libelle": "Pièces analysées"
+    },
+    {
+     "valeur": "3",
+     "libelle": "Contradictions relevées"
+    },
+    {
+     "valeur": "4",
+     "libelle": "Pièces manquantes"
+    }
+   ]
+  },
+  {
+   "p": "Lagune Matériaux BTP SARL a livré du béton prêt à l'emploi au chantier de l'immeuble « Les Cocotiers » de Bâtisseurs Réunis SA entre février et juin 2026, sur la base d'un contrat cadre du 12 janvier 2026. Neuf factures restent impayées pour 74 600 000 FCFA. Le débiteur invoque la non-conformité de deux livraisons (résistance insuffisante) mais n'a émis de réserve écrite que pour l'une d'elles, et tardivement. Le recouvrement par injonction de payer est envisageable pour la part non contestée ; la part contestée appelle une expertise."
+  },
+  {
+   "encadre": {
+    "titre": "Délai à surveiller",
+    "texte": "La mise en demeure du 14 octobre 2026 est restée sans réponse. Le contrat prévoit une tentative de règlement amiable de 30 jours avant toute action (article 18), échue le 13 novembre : la voie judiciaire est ouverte."
+   }
+  },
+  {
+   "h1": "Chronologie"
+  },
+  {
+   "tableau": {
+    "entetes": [
+     "Date",
+     "Fait",
+     "Pièce",
+     "Preuve"
+    ],
+    "lignes": [
+     [
+      "12/01/2026",
+      "Signature du contrat cadre de fourniture (prix, paiement à 45 jours, réserves sous 48 heures)",
+      "P. 1",
+      "Établi"
+     ],
+     [
+      "03/02/2026",
+      "Première livraison, bons signés par le conducteur de travaux",
+      "P. 2",
+      "Établi"
+     ],
+     [
+      "14/03/2026",
+      "Livraison du lot 6 (dalle du 3e étage)",
+      "P. 6",
+      "Établi"
+     ],
+     [
+      "18/03/2026",
+      "Courriel du client signalant des « doutes » sur la résistance du lot 6",
+      "P. 9",
+      "Allégué"
+     ],
+     [
+      "02/04/2026",
+      "Essais d'écrasement du laboratoire du client : 22 MPa pour 25 attendus",
+      "P. 11",
+      "Établi (pièce unilatérale)"
+     ],
+     [
+      "15/04/2026",
+      "Livraison du lot 9 ; aucune réserve sur le bon",
+      "P. 13",
+      "Établi"
+     ],
+     [
+      "30/06/2026",
+      "Dernière livraison ; total livré 186 400 000 FCFA",
+      "P. 16",
+      "Établi"
+     ],
+     [
+      "31/07/2026",
+      "Relevé de compte : 74 600 000 FCFA impayés (factures 26-0211 à 26-0229)",
+      "P. 18",
+      "Établi"
+     ],
+     [
+      "22/08/2026",
+      "Courriel du client contestant les lots 6 et 9 et suspendant tout paiement",
+      "P. 19",
+      "Allégué"
+     ],
+     [
+      "14/10/2026",
+      "Mise en demeure par lettre recommandée avec accusé de réception",
+      "P. 21-22",
+      "Établi"
+     ]
+    ],
+    "num": [],
+    "largeurs": [
+     2.2,
+     9.4,
+     1.6,
+     3.4
+    ]
+   }
+  },
+  {
+   "h1": "Contradictions et pièces manquantes"
+  },
+  {
+   "puces": [
+    "Le lot 9 n'a fait l'objet d'aucune réserve sur le bon de livraison (P. 13), contrairement au courriel du 22 août (P. 19).",
+    "Les essais du 2 avril (P. 11) portent sur des éprouvettes prélevées par le client seul, hors présence du fournisseur.",
+    "Le client évoque des « pénalités de retard » que le contrat cadre ne prévoit pas (P. 1, article 9)."
+   ]
+  },
+  {
+   "tableau": {
+    "entetes": [
+     "Pièce attendue",
+     "Pourquoi",
+     "À demander à"
+    ],
+    "lignes": [
+     [
+      "Accusé de réception de la mise en demeure",
+      "Point de départ des intérêts et preuve de la réception",
+      "Client"
+     ],
+     [
+      "Fiches de prélèvement des éprouvettes du lot 6",
+      "Contester la valeur probante des essais",
+      "Partie adverse (sommation)"
+     ],
+     [
+      "Procès-verbal de réception de la dalle du 3e étage",
+      "Montrer l'acceptation de l'ouvrage",
+      "Client ou maître d'œuvre"
+     ],
+     [
+      "Factures 26-0211 à 26-0229 signées pour réception",
+      "Établir la créance",
+      "Client"
+     ]
+    ],
+    "num": [],
+    "largeurs": [
+     5.8,
+     6.6,
+     4.2
+    ]
+   }
+  },
+  {
+   "h1": "Questions au client et points de droit"
+  },
+  {
+   "numeros": [
+    "Le conducteur de travaux du client a-t-il contresigné les fiches de prélèvement du lot 6 ?",
+    "Existe-t-il un échange écrit avant le 22 août acceptant le report de paiement ?",
+    "Souhaitez-vous privilégier un recouvrement rapide de la part non contestée (63 200 000 FCFA) ?"
+   ]
+  },
+  {
+   "puces": [
+    "Recevabilité d'une requête en injonction de payer pour la part certaine, liquide et exigible (textes OHADA à charger).",
+    "Force probante d'essais réalisés unilatéralement ; opportunité d'une expertise judiciaire.",
+    "Opposabilité de la clause de réserves sous 48 heures (article 7 du contrat cadre)."
+   ]
+  },
+  {
+   "signature": [
+    "Préparé par",
+    "Me Nadège Aka, collaboratrice"
+   ]
+  }
+ ]
+}

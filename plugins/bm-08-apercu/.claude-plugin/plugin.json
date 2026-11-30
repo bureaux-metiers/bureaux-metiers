@@ -1,0 +1,16 @@
+{
+  "name": "bm-08-apercu",
+  "version": "4.0.0",
+  "description": "Aperçu du Bureau Métier BM-08 — Architectes et bureaux d'études : une skill de démonstration (Compte rendu de chantier).",
+  "author": {
+    "name": "Bureaux Métiers — Strateis Partners",
+    "email": "ceo@strateis.co"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "bureaux-metiers",
+    "afrique-de-l-ouest",
+    "ohada",
+    "bm-08"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "bm-10-apercu",
+  "version": "4.0.0",
+  "description": "Aperçu du Bureau Métier BM-10 — Cabinets d'audit, d'expertise comptable et de commissariat aux comptes : une skill de démonstration (Dossier de commissariat aux comptes).",
+  "author": {
+    "name": "Bureaux Métiers — Strateis Partners",
+    "email": "ceo@strateis.co"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "bureaux-metiers",
+    "afrique-de-l-ouest",
+    "ohada",
+    "bm-10"
+  ]
+}

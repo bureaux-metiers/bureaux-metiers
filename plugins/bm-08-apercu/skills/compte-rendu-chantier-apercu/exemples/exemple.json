@@ -1,0 +1,160 @@
+{
+ "charte": {
+  "nom": "Atelier Lumière Architectes",
+  "adresse": "Rue du Lycée technique, Cocody, Abidjan",
+  "contact": "+225 27 22 48 90 12 · agence@atelier-lumiere.ci",
+  "mentions": "SARL d'architecture inscrite à l'Ordre des architectes de Côte d'Ivoire",
+  "couleur": "#18181b",
+  "couleur_fonce": "#09090b",
+  "accent": "#65a30d",
+  "sigles": [
+   "Architecture",
+   "Maîtrise d'œuvre",
+   "Suivi de chantier"
+  ]
+ },
+ "document": {
+  "type": "note",
+  "kicker": "COMPTE RENDU DE CHANTIER",
+  "titre": "Compte rendu de réunion de chantier n° 14",
+  "sous_titre": "Villa Traoré, Riviera Golf — réunion du 26 novembre 2026",
+  "reference": "P-2025-07 · CR-14",
+  "lieu_date": "Abidjan, le 27 novembre 2026",
+  "fichier": "BM-08 - Demo - Compte rendu de chantier n14"
+ },
+ "blocs": [
+  {
+   "kv": [
+    [
+     "Présents",
+     "Arch. Yao Konan (Atelier Lumière) ; M. et Mme Traoré (maîtres d'ouvrage) ; Bati-Plus (gros œuvre) ; Électro-Services (électricité) ; Aqua Confort (plomberie)"
+    ],
+    [
+     "Absents",
+     "Menuiseries Ébène (excusé)"
+    ],
+    [
+     "Diffusion",
+     "Présents, absents, bureau de contrôle"
+    ]
+   ]
+  },
+  {
+   "tableau": {
+    "entetes": [
+     "Lot",
+     "Entreprise",
+     "Avancement",
+     "Écart au planning"
+    ],
+    "lignes": [
+     [
+      "Gros œuvre",
+      "Bati-Plus",
+      "96 %",
+      "+ 4 jours"
+     ],
+     [
+      "Électricité",
+      "Électro-Services",
+      "55 %",
+      "Conforme"
+     ],
+     [
+      "Plomberie",
+      "Aqua Confort",
+      "60 %",
+      "+ 6 jours"
+     ],
+     [
+      "Menuiseries extérieures",
+      "Menuiseries Ébène",
+      "20 %",
+      "+ 12 jours"
+     ]
+    ],
+    "num": [],
+    "largeurs": [
+     4,
+     4.4,
+     3,
+     5.2
+    ]
+   }
+  },
+  {
+   "tableau": {
+    "entetes": [
+     "N°",
+     "Lot",
+     "Observation",
+     "Délai",
+     "Statut"
+    ],
+    "lignes": [
+     [
+      "13-02",
+      "Gros œuvre",
+      "Reprise des enduits fissurés de la façade est",
+      "30/11",
+      "Levée"
+     ],
+     [
+      "13-05",
+      "Plomberie",
+      "Essai de mise en pression du réseau d'eau froide à réaliser en présence de l'architecte",
+      "03/12",
+      "En cours"
+     ],
+     [
+      "14-01",
+      "Gros œuvre",
+      "Garde-corps provisoire manquant sur la terrasse de l'étage : à poser avant toute intervention",
+      "Immédiat",
+      "Nouvelle"
+     ],
+     [
+      "14-02",
+      "Électricité",
+      "Gaines non conformes au plan dans la chambre 2 (prises déplacées sans accord) : remettre au plan",
+      "04/12",
+      "Nouvelle"
+     ],
+     [
+      "14-03",
+      "Menuiseries",
+      "Fournir le planning de fabrication et de pose des baies vitrées",
+      "02/12",
+      "Nouvelle"
+     ]
+    ],
+    "num": [],
+    "largeurs": [
+     1.4,
+     2.4,
+     8.2,
+     2,
+     2.6
+    ]
+   }
+  },
+  {
+   "h3": "Décisions et points en attente"
+  },
+  {
+   "puces": [
+    "Décision des maîtres d'ouvrage : carrelage de la terrasse en grès cérame antidérapant, référence G-AD 60, sans incidence de prix (devis joint).",
+    "En attente : choix du coloris des menuiseries extérieures, réponse attendue avant le 2 décembre faute de quoi le retard s'aggrave."
+   ]
+  },
+  {
+   "p": "Prochaine réunion : jeudi 3 décembre 2026 à 9 h sur le chantier. Sauf observation écrite sous huit jours, le présent compte rendu est réputé accepté par les participants."
+  },
+  {
+   "signature": [
+    "L'architecte",
+    "Arch. Yao Konan, chef de projet"
+   ]
+  }
+ ]
+}

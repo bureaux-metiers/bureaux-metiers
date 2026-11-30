@@ -1,0 +1,203 @@
+{
+ "charte": {
+  "nom": "Perspectives Compétences",
+  "adresse": "Boulevard Latrille, Cocody II Plateaux, Abidjan",
+  "contact": "+225 27 22 50 64 33 · formation@perspectives-competences.ci",
+  "mentions": "Cabinet de formation agréé — SARL",
+  "couleur": "#be185d",
+  "couleur_fonce": "#831843",
+  "accent": "#0d9488",
+  "sigles": [
+   "Formation professionnelle",
+   "Ingénierie pédagogique",
+   "Entreprises"
+  ]
+ },
+ "document": {
+  "type": "rapport",
+  "kicker": "RAPPORT DE FIN DE FORMATION",
+  "titre": "Management d'équipe et délégation",
+  "sous_titre": "Session S26-148 — Riviera Pharma SA — 17 au 19 novembre 2026, Abidjan",
+  "reference": "S26-148 · Convention CF-26-466",
+  "date": "30 novembre 2026",
+  "destinataire_court": "À l'attention du responsable formation de Riviera Pharma SA",
+  "confidentialite": "Document remis au client",
+  "fichier": "BM-03 - Demo - Rapport de fin de formation S26-148"
+ },
+ "blocs": [
+  {
+   "h1": "Synthèse"
+  },
+  {
+   "chiffres": [
+    {
+     "valeur": "14",
+     "libelle": "Participants"
+    },
+    {
+     "valeur": "96,4 %",
+     "libelle": "Assiduité moyenne"
+    },
+    {
+     "valeur": "+4,9 pts",
+     "libelle": "Gain moyen sur 20"
+    },
+    {
+     "valeur": "4,39 / 5",
+     "libelle": "Satisfaction globale"
+    }
+   ]
+  },
+  {
+   "p": "La session a réuni 14 managers de proximité de Riviera Pharma SA pendant trois jours (21 heures). 14 participants sur 14 progressent entre le test d'entrée et le test de sortie ; la moyenne passe de 8,8 à 13,6 sur 20. 13 participants reçoivent l'attestation ; 1 ne l'obtiennent pas faute d'assiduité suffisante."
+  },
+  {
+   "h1": "Déroulement"
+  },
+  {
+   "kv": [
+    [
+     "Formateur",
+     "Dr Serge Kouakou"
+    ],
+    [
+     "Lieu",
+     "Salle de formation de Perspectives Compétences, Cocody II Plateaux"
+    ],
+    [
+     "Durée",
+     "3 jours, 21 heures"
+    ],
+    [
+     "Méthodes",
+     "Apports courts, études de cas tirées du contexte pharmaceutique, jeux de rôle filmés, plan d'action individuel"
+    ],
+    [
+     "Supports remis",
+     "Livret du participant, fiches outils, grille d'entretien de délégation"
+    ]
+   ]
+  },
+  {
+   "tableau": {
+    "entetes": [
+     "Jour",
+     "Thèmes",
+     "Mises en situation"
+    ],
+    "lignes": [
+     [
+      "1",
+      "Rôle du manager de proximité, styles de management, situations de management",
+      "Autodiagnostic, analyse de cas « l'équipe de nuit »"
+     ],
+     [
+      "2",
+      "Délégation : quoi, à qui, comment ; fixer des objectifs ; suivre sans contrôler",
+      "Jeux de rôle filmés d'entretiens de délégation"
+     ],
+     [
+      "3",
+      "Feed-back et recadrage ; motivation ; plan d'action individuel",
+      "Entraînement au feed-back, présentation des plans d'action"
+     ]
+    ],
+    "num": [],
+    "largeurs": [
+     1.4,
+     8.6,
+     6.6
+    ]
+   }
+  },
+  {
+   "h1": "Présence et attestations"
+  },
+  {
+   "p": "Assiduité moyenne : 96,4 %. Seuil d'attestation : 80 % des heures. Participants non attestés : Mariam Bamba. Les absences ont été signalées au responsable formation le jour même."
+  },
+  {
+   "h1": "Satisfaction et acquis"
+  },
+  {
+   "tableau": {
+    "entetes": [
+     "Rubrique",
+     "Note moyenne sur 5"
+    ],
+    "lignes": [
+     [
+      "Contenu",
+      "4,29"
+     ],
+     [
+      "Animation",
+      "4,79"
+     ],
+     [
+      "Organisation et logistique",
+      "3,86"
+     ],
+     [
+      "Utilité pour le poste",
+      "4,64"
+     ]
+    ],
+    "num": [
+     1
+    ],
+    "largeurs": [
+     10,
+     6.6
+    ],
+    "total": [
+     "Satisfaction globale",
+     "4,39"
+    ]
+   }
+  },
+  {
+   "barres": {
+    "libelles": [
+     "moins de 10",
+     "10 à 12",
+     "12 à 15",
+     "15 et plus"
+    ],
+    "valeurs": [
+     1,
+     3,
+     4,
+     6
+    ],
+    "unite": "stagiaires"
+   },
+   "titre": "Répartition des notes au test de sortie (sur 20)"
+  },
+  {
+   "p": "92,9 % des participants recommanderaient la formation. La rubrique « organisation » est la moins bien notée : la salle était trop petite pour les jeux de rôle du deuxième jour ; une salle supplémentaire sera réservée pour les prochaines sessions."
+  },
+  {
+   "h1": "Recommandations"
+  },
+  {
+   "numeros": [
+    "Faire un point à trois mois entre chaque participant et son responsable sur le plan d'action individuel (grille fournie).",
+    "Proposer aux 1 participants non attestés de rejoindre la session de février 2027.",
+    "Compléter le parcours par le module « Conduite d'entretiens annuels » pour les chefs d'équipe nouvellement promus."
+   ]
+  },
+  {
+   "signature": [
+    [
+     "Le formateur",
+     "Dr Serge Kouakou"
+    ],
+    [
+     "La chargée de formation",
+     "Salimata Dembélé"
+    ]
+   ]
+  }
+ ]
+}
