@@ -47,4 +47,4 @@ if(j.ok&&j.livraison)return done(j.livraison,j.email);if(j.ok&&j.metier_a_confir
 if(j.ok&&j.reglement){$('spin').hidden=true;$('h').textContent='Merci, votre règlement est reçu.';$('lead').textContent='Montant : '+fm(j.montant)+' FCFA. Nous revenons vers vous pour la suite de votre demande.';return}
 if(n<4&&/statut|introuvable/.test(j.raison||''))return setTimeout(()=>go(n+1),2500);base();fallback()}catch(e){base();fallback()}}
 base();go();
-</script></body></html>
+</script><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9941be3ba95e42a69d5308b2229b1337"}'></script></body></html>

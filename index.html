@@ -309,4 +309,4 @@ if(Q.get('m')||Q.get('f')||location.hash==='#commander')openCmd(Q.get('m')||'',Q
 const hd=document.getElementById('hd');addEventListener('scroll',()=>hd.classList.toggle('s',scrollY>10),{passive:true});
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(e=>io.observe(e));
-</script></body></html>
+</script><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9941be3ba95e42a69d5308b2229b1337"}'></script></body></html>
