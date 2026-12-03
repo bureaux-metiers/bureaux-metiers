@@ -1,7 +1,7 @@
 {
   "name": "bm-09-apercu",
   "version": "4.0.0",
-  "description": "Aperçu du Bureau Métier BM-09 — Consultants, coachs et formateurs en ligne : une skill de démonstration (Proposition commerciale).",
+  "description": "Aperçu du Bureau Métier BM-09 — Documentation juridique (Sankoré) : une skill de démonstration (Recherche juridique sourcée).",
   "author": {
     "name": "Bureaux Métiers — Strateis Partners",
     "email": "ceo@strateis.co"
@@ -11,6 +11,7 @@
     "bureaux-metiers",
     "afrique-de-l-ouest",
     "ohada",
+    "documentation-juridique",
     "bm-09"
   ]
 }

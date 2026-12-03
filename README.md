@@ -21,7 +21,7 @@ Chaque Bureau Métier réunit :
 | BM-06 | Administrateurs de biens et agences immobilières | Akwaba Gestion | Compte rendu au propriétaire, Rédaction de bail, État des lieux, Recouvrement des loyers |
 | BM-07 | Courtiers d'assurance | Atlantique Courtage 360 | Comparatif d'offres d'assurance, Cahier de consultation des compagnies, Gestion de sinistre, Revue du portefeuille et renouvellements |
 | BM-08 | Architectes et bureaux d'études | Atelier Projets | Compte rendu de chantier, Note d'honoraires de l'architecte, CCTP et descriptif, Analyse des offres des entreprises |
-| BM-09 | Consultants, coachs et formateurs en ligne | Nomade Studio | Proposition commerciale, Rapport de mission, Publication d'expertise, Kit d'atelier de facilitation |
+| BM-09 | Documentation juridique | Sankoré | Recherche juridique sourcée, Fiche d'arrêt, Indexation du fonds documentaire, Comparaison de versions d'un texte |
 | BM-10 | Cabinets d'audit, d'expertise comptable et de commissariat aux comptes | Kora Missions | Dossier de commissariat aux comptes, Revue analytique SYSCOHADA, Circularisation des tiers, Offre d'audit conforme |
 | BM-11 | Coopératives et exportateurs de cacao, café et anacarde | Nawa Trace | Dossier de diligence d'un lot, État de paiement des producteurs, Rapport du contrôle interne, Rapport de campagne à l'assemblée générale |
 | BM-12 | Paie et gestion du personnel | Lagune Paie | Livre de paie et déclarations, Contrat de travail, Solde de tout compte, Procédure disciplinaire |

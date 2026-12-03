@@ -1,0 +1,147 @@
+{
+ "charte": {
+  "nom": "Sylla Ndiaye & Associés",
+  "adresse": "Immeuble Les Harmonies, avenue Chardy, Plateau, Abidjan",
+  "contact": "+225 27 20 22 48 90 · documentation@sylla-ndiaye.ci",
+  "mentions": "Société civile professionnelle d'avocats inscrite au Barreau de Côte d'Ivoire",
+  "couleur": "#0e5e6f",
+  "couleur_fonce": "#083c48",
+  "accent": "#c2255c",
+  "sigles": [
+   "Textes",
+   "Jurisprudence",
+   "Veille"
+  ]
+ },
+ "document": {
+  "type": "note",
+  "kicker": "RECHERCHE JURIDIQUE",
+  "titre": "Délai d'opposition à une ordonnance d'injonction de payer",
+  "sous_titre": "Ordonnance signifiée à personne le 3 novembre 2026 — dossier Bâtisseurs Réunis",
+  "reference": "R-2026-0187",
+  "date": "4 novembre 2026",
+  "destinataire_court": "Pour Me Cheick Ndiaye, associé",
+  "confidentialite": "Couvert par le secret professionnel",
+  "fichier": "BM-09 - Demo - Recherche delai opposition IP"
+ },
+ "blocs": [
+  {
+   "h2": "Réponse courte"
+  },
+  {
+   "p": "L'opposition doit être formée dans les **dix jours** qui suivent la signification de l'ordonnance (Acte uniforme portant organisation des procédures simplifiées de recouvrement et des voies d'exécution du 17 octobre 2023, article 10). Ni le jour de la signification ni celui de l'échéance ne comptent, et un délai qui expire un jour non ouvrable est reporté au premier jour ouvrable suivant (articles 1-14 et 1-15). Pour une signification à personne le mardi 3 novembre 2026, le dernier jour utile calculé selon ces règles est le **lundi 16 novembre 2026**. Par prudence, nous recommandons de former l'opposition au plus tard le **vendredi 13 novembre 2026**."
+  },
+  {
+   "h2": "Règles applicables"
+  },
+  {
+   "p": "**Délai.** L'opposition est formée dans les dix jours de la signification, augmentés le cas échéant des délais de distance (AUPSRVE 2023, art. 10, al. 1). Si le débiteur n'a pas reçu personnellement la signification, le délai court du premier acte signifié à personne ou de la première mesure d'exécution qui rend ses biens indisponibles (art. 10, al. 2)."
+  },
+  {
+   "p": "**Forme.** Dans le même acte que l'opposition, et à peine de déchéance, l'opposant signifie son recours à toutes les parties, à l'huissier et au greffe de la juridiction qui a rendu l'ordonnance, et assigne à comparaître à une date qui ne peut excéder trente jours à compter de l'opposition (art. 11)."
+  },
+  {
+   "p": "**Computation.** Le jour du point de départ et celui de l'échéance ne sont pas comptés (art. 1-14). Tout délai expire le dernier jour à minuit ; s'il expire hors des jours ouvrables, l'acte peut être accompli le premier jour ouvrable suivant (art. 1-15)."
+  },
+  {
+   "p": "**Version applicable.** L'acte uniforme de 2023 abroge et remplace celui du 10 avril 1998 ; il ne s'applique qu'aux procédures engagées après son entrée en vigueur, les procédures antérieures restant soumises à l'ancien texte (art. 337). La requête de Lagune Matériaux a été déposée le 21 octobre 2026 : le texte de 2023 s'applique."
+  },
+  {
+   "h2": "Application au cas"
+  },
+  {
+   "tableau": {
+    "entetes": [
+     "Étape",
+     "Date",
+     "Fondement"
+    ],
+    "lignes": [
+     [
+      "Signification à personne (point de départ, non compté)",
+      "mardi 3 novembre 2026",
+      "art. 10 et 1-14"
+     ],
+     [
+      "Dixième jour (échéance, non comptée)",
+      "vendredi 13 novembre 2026",
+      "art. 1-14"
+     ],
+     [
+      "Fin du délai à minuit",
+      "samedi 14 novembre 2026",
+      "art. 1-15, al. 1"
+     ],
+     [
+      "Report au premier jour ouvrable",
+      "lundi 16 novembre 2026",
+      "art. 1-15, al. 2"
+     ],
+     [
+      "Date recommandée pour l'opposition",
+      "vendredi 13 novembre 2026",
+      "Prudence"
+     ]
+    ],
+    "num": [],
+    "largeurs": [
+     7.6,
+     4.6,
+     4.4
+    ]
+   }
+  },
+  {
+   "h2": "Points à vérifier"
+  },
+  {
+   "puces": [
+    "Délais de distance : l'article 10 y renvoie sans les fixer. **Non trouvé dans le fonds** : le code de procédure civile ivoirien n'y est pas chargé. Texte à charger avant de s'en prévaloir.",
+    "Le fonds contient aussi l'acte uniforme de 1998 (délai de quinze jours), abrogé : il ne doit pas être utilisé pour ce dossier. Trois exemplaires en circulent dans le Drive ; le registre les marque « abrogé ».",
+    "Confirmer avec le client la date et le mode de signification (procès-verbal de l'huissier)."
+   ]
+  },
+  {
+   "h2": "Sources"
+  },
+  {
+   "tableau": {
+    "entetes": [
+     "Document du fonds",
+     "Articles",
+     "Statut au registre"
+    ],
+    "lignes": [
+     [
+      "AUPSRVE du 17 octobre 2023 (JO OHADA, numéro spécial du 15 novembre 2023) — F-0007",
+      "1-14, 1-15, 10, 11, 337",
+      "En vigueur depuis le 16 février 2024"
+     ],
+     [
+      "AUPSRVE du 10 avril 1998 — F-0008",
+      "10 (quinze jours)",
+      "Abrogé, pour comparaison seulement"
+     ],
+     [
+      "Comparaison des versions 1998 et 2023 — C-2026-031",
+      "Livre I",
+      "Note interne du cabinet"
+     ]
+    ],
+    "num": [],
+    "largeurs": [
+     9.2,
+     3.6,
+     3.8
+    ],
+    "note": "Liens : Drive du cabinet, dossier « Sankoré - Fonds / 01 Textes communautaires / OHADA »."
+   }
+  },
+  {
+   "signature": [
+    "Recherche établie par",
+    "Mariam Fofana, documentaliste juridique — relue par Me Patricia N'Guessan"
+   ]
+  }
+ ]
+}
